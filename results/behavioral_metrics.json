@@ -1,0 +1,15 @@
+{
+  "status": "protocol_only",
+  "as_of": "2026-12-14",
+  "observations_present": false,
+  "experiments": {
+    "E1": {"status": "unexecuted", "target_evaluations": 72},
+    "E2": {"status": "unexecuted", "target_evaluations": 48},
+    "E3": {"status": "unexecuted", "target_evaluations": 48}
+  },
+  "total_target_evaluations": 168,
+  "model_invocations": null,
+  "metrics": null,
+  "figures": [],
+  "note": "No empirical result or figure may be populated until actual observations, frozen prompts, and verified ground truth are available."
+}
