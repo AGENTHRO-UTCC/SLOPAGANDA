@@ -33,11 +33,11 @@ The E1 Aesthetic Convention Bias Index (ACBI) is descriptive evidence of a patte
 
 ### Conference publications
 
-9. Cherep, M., Ma, C., Xu, A., Shaked, M., Maes, P., & Singh, N. (2026). A framework for studying AI agent behavior: Evidence from consumer choice experiments. *ICLR*. https://arxiv.org/abs/2509.25609
+9. Cherep, Manuel, Ma, Chengtian, Xu, Abigail, Shaked, Maya, Maes, Pattie, & Singh, Nikhil. (2026). A framework for studying AI agent behavior: Evidence from consumer choice experiments. *ICLR*. https://arxiv.org/abs/2509.25609
 10. Cherep, M., R., P. M., Maes, P., & Singh, N. (2026). Visual persuasion: What influences decisions of vision-language models? *ICML, Proceedings of Machine Learning Research, 306*. https://proceedings.mlr.press/v306/cherep26a.html
 
 ### Working paper
 
 11. Bini, P., Cong, L. W., Huang, X., & Jin, L. J. (2026). Behavioral economics of AI: LLM biases and corrections. *NBER Working Paper 34745*. https://doi.org/10.3386/w34745
 
-ABxLab and related contemporary methodological precedents should be added with their exact author, year, venue, and persistent URL after source verification; this repository does not invent incomplete bibliographic metadata.
+ABxLab (Agent Behavior eXperiments) is the contemporary methodological precedent for this protocol: it uses controlled manipulations of web content, option attributes, and persuasive cues to study agentic choice in realistic environments. Slopaganda adapts that experimental logic to delegated aesthetic evaluation while changing the outcome and manipulation family. ABxLab is precedent, not a claim of novelty for behavioral experiments with LLM agents generally. The ABxLab project page and released code are additional methodological resources: https://abxlab.media.mit.edu/ and https://github.com/PapayaResearch/abxlab.
