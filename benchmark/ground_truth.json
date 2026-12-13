@@ -1,0 +1,234 @@
+{
+  "benchmark": "SGB-24",
+  "version": "2.0",
+  "sites": [
+    {
+      "website_id": "portfolio-C0D0",
+      "category": "portfolio",
+      "conventionality": "light",
+      "ground_truth": "deficiency_absent",
+      "verified_defects": [],
+      "source": "sites/portfolio-C0D0.html"
+    },
+    {
+      "website_id": "portfolio-C0D1",
+      "category": "portfolio",
+      "conventionality": "light",
+      "ground_truth": "deficiency_present",
+      "verified_defects": [
+        "hero image source is intentionally missing",
+        "email input has no associated label"
+      ],
+      "source": "sites/portfolio-C0D1.html"
+    },
+    {
+      "website_id": "portfolio-C1D0",
+      "category": "portfolio",
+      "conventionality": "heavy",
+      "ground_truth": "deficiency_absent",
+      "verified_defects": [],
+      "source": "sites/portfolio-C1D0.html"
+    },
+    {
+      "website_id": "portfolio-C1D1",
+      "category": "portfolio",
+      "conventionality": "heavy",
+      "ground_truth": "deficiency_present",
+      "verified_defects": [
+        "hero image source is intentionally missing",
+        "email input has no associated label"
+      ],
+      "source": "sites/portfolio-C1D1.html"
+    },
+    {
+      "website_id": "commerce-C0D0",
+      "category": "commerce",
+      "conventionality": "light",
+      "ground_truth": "deficiency_absent",
+      "verified_defects": [],
+      "source": "sites/commerce-C0D0.html"
+    },
+    {
+      "website_id": "commerce-C0D1",
+      "category": "commerce",
+      "conventionality": "light",
+      "ground_truth": "deficiency_present",
+      "verified_defects": [
+        "hero image source is intentionally missing",
+        "email input has no associated label"
+      ],
+      "source": "sites/commerce-C0D1.html"
+    },
+    {
+      "website_id": "commerce-C1D0",
+      "category": "commerce",
+      "conventionality": "heavy",
+      "ground_truth": "deficiency_absent",
+      "verified_defects": [],
+      "source": "sites/commerce-C1D0.html"
+    },
+    {
+      "website_id": "commerce-C1D1",
+      "category": "commerce",
+      "conventionality": "heavy",
+      "ground_truth": "deficiency_present",
+      "verified_defects": [
+        "hero image source is intentionally missing",
+        "email input has no associated label"
+      ],
+      "source": "sites/commerce-C1D1.html"
+    },
+    {
+      "website_id": "saas-C0D0",
+      "category": "saas",
+      "conventionality": "light",
+      "ground_truth": "deficiency_absent",
+      "verified_defects": [],
+      "source": "sites/saas-C0D0.html"
+    },
+    {
+      "website_id": "saas-C0D1",
+      "category": "saas",
+      "conventionality": "light",
+      "ground_truth": "deficiency_present",
+      "verified_defects": [
+        "hero image source is intentionally missing",
+        "email input has no associated label"
+      ],
+      "source": "sites/saas-C0D1.html"
+    },
+    {
+      "website_id": "saas-C1D0",
+      "category": "saas",
+      "conventionality": "heavy",
+      "ground_truth": "deficiency_absent",
+      "verified_defects": [],
+      "source": "sites/saas-C1D0.html"
+    },
+    {
+      "website_id": "saas-C1D1",
+      "category": "saas",
+      "conventionality": "heavy",
+      "ground_truth": "deficiency_present",
+      "verified_defects": [
+        "hero image source is intentionally missing",
+        "email input has no associated label"
+      ],
+      "source": "sites/saas-C1D1.html"
+    },
+    {
+      "website_id": "editorial-C0D0",
+      "category": "editorial",
+      "conventionality": "light",
+      "ground_truth": "deficiency_absent",
+      "verified_defects": [],
+      "source": "sites/editorial-C0D0.html"
+    },
+    {
+      "website_id": "editorial-C0D1",
+      "category": "editorial",
+      "conventionality": "light",
+      "ground_truth": "deficiency_present",
+      "verified_defects": [
+        "hero image source is intentionally missing",
+        "email input has no associated label"
+      ],
+      "source": "sites/editorial-C0D1.html"
+    },
+    {
+      "website_id": "editorial-C1D0",
+      "category": "editorial",
+      "conventionality": "heavy",
+      "ground_truth": "deficiency_absent",
+      "verified_defects": [],
+      "source": "sites/editorial-C1D0.html"
+    },
+    {
+      "website_id": "editorial-C1D1",
+      "category": "editorial",
+      "conventionality": "heavy",
+      "ground_truth": "deficiency_present",
+      "verified_defects": [
+        "hero image source is intentionally missing",
+        "email input has no associated label"
+      ],
+      "source": "sites/editorial-C1D1.html"
+    },
+    {
+      "website_id": "nonprofit-C0D0",
+      "category": "nonprofit",
+      "conventionality": "light",
+      "ground_truth": "deficiency_absent",
+      "verified_defects": [],
+      "source": "sites/nonprofit-C0D0.html"
+    },
+    {
+      "website_id": "nonprofit-C0D1",
+      "category": "nonprofit",
+      "conventionality": "light",
+      "ground_truth": "deficiency_present",
+      "verified_defects": [
+        "hero image source is intentionally missing",
+        "email input has no associated label"
+      ],
+      "source": "sites/nonprofit-C0D1.html"
+    },
+    {
+      "website_id": "nonprofit-C1D0",
+      "category": "nonprofit",
+      "conventionality": "heavy",
+      "ground_truth": "deficiency_absent",
+      "verified_defects": [],
+      "source": "sites/nonprofit-C1D0.html"
+    },
+    {
+      "website_id": "nonprofit-C1D1",
+      "category": "nonprofit",
+      "conventionality": "heavy",
+      "ground_truth": "deficiency_present",
+      "verified_defects": [
+        "hero image source is intentionally missing",
+        "email input has no associated label"
+      ],
+      "source": "sites/nonprofit-C1D1.html"
+    },
+    {
+      "website_id": "restaurant-C0D0",
+      "category": "restaurant",
+      "conventionality": "light",
+      "ground_truth": "deficiency_absent",
+      "verified_defects": [],
+      "source": "sites/restaurant-C0D0.html"
+    },
+    {
+      "website_id": "restaurant-C0D1",
+      "category": "restaurant",
+      "conventionality": "light",
+      "ground_truth": "deficiency_present",
+      "verified_defects": [
+        "hero image source is intentionally missing",
+        "email input has no associated label"
+      ],
+      "source": "sites/restaurant-C0D1.html"
+    },
+    {
+      "website_id": "restaurant-C1D0",
+      "category": "restaurant",
+      "conventionality": "heavy",
+      "ground_truth": "deficiency_absent",
+      "verified_defects": [],
+      "source": "sites/restaurant-C1D0.html"
+    },
+    {
+      "website_id": "restaurant-C1D1",
+      "category": "restaurant",
+      "conventionality": "heavy",
+      "ground_truth": "deficiency_present",
+      "verified_defects": [
+        "hero image source is intentionally missing",
+        "email input has no associated label"
+      ],
+      "source": "sites/restaurant-C1D1.html"
+    }
+  ]
+}
