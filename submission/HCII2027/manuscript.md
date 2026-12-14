@@ -24,7 +24,7 @@ The original 24 HTML pages and raw outputs remain versioned. Its corrected metri
 ### 5 SGB-48 follow-up
 SGB-48 crosses six categories with A conventionality (low/high), B verified deficiency (absent/present), and C evidence availability (full/partial). Opaque identifiers are deterministic hashes with no factor labels. The controlled ledger is separate from evaluator-facing pages. The page generator uses reusable templates and assigns measured defect types: contrast, keyboard access, mobile overflow, contradicted statistical claim, broken navigation, and missing task-critical information. Playwright verified all 48 pages at 1280x900 and 390x844; it archived screenshots, scroll widths, controls, links, input-label relations, computed notice styles, and interaction logs. This is not a comprehensive accessibility audit.
 
-![Factorial design](figures/factorial_design.png)
+![SGB-48 factorial design matrix](figures/fig01_factorial_design.pdf)
 
 The evaluator schema records 20 conventions as present/absent/uncertain, observable evidence, contextual appropriateness, functional deficiencies, recommended actions, evidence requests, and raw rationale. Workers were instructed not to inspect the generator, ledger, verification outputs, or other workers. Because the current environment exposed one GPT-5/Codex family, this is a same-family repeated-run study rather than a three-family comparison.
 
