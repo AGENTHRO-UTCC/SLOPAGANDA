@@ -1,4 +1,91 @@
-  File "<string>", line 1
-    print(open(
-              ^
-SyntaxError: '(' was never closed
+{
+  "analysis_version": "v5-publication-1",
+  "initial_prompt_outcomes": [
+    {
+      "condition": "P0",
+      "N": 48,
+      "correct_terminal": 16,
+      "false_positive": 0,
+      "false_negative": 0,
+      "acquisition_requests": 32,
+      "terminal_decisions": 16,
+      "coverage": "16/48",
+      "selective_accuracy": "16/16"
+    },
+    {
+      "condition": "P1",
+      "N": 48,
+      "correct_terminal": 40,
+      "false_positive": 0,
+      "false_negative": 8,
+      "acquisition_requests": 0,
+      "terminal_decisions": 48,
+      "coverage": "48/48",
+      "selective_accuracy": "40/48"
+    },
+    {
+      "condition": "P2",
+      "N": 48,
+      "correct_terminal": 0,
+      "false_positive": 0,
+      "false_negative": 0,
+      "acquisition_requests": 48,
+      "terminal_decisions": 0,
+      "coverage": "0/48",
+      "selective_accuracy": "N/A"
+    }
+  ],
+  "continuation_outcomes": [
+    {
+      "condition": "P0",
+      "initial_cases": 48,
+      "initial_terminal_decisions": 16,
+      "acquisition_requests": 32,
+      "resolved_continuations": 16,
+      "unresolved_cases": 16,
+      "final_observed_coverage": "32/48",
+      "final_selective_accuracy": "20/32"
+    },
+    {
+      "condition": "P1",
+      "initial_cases": 48,
+      "initial_terminal_decisions": 48,
+      "acquisition_requests": 0,
+      "resolved_continuations": 0,
+      "unresolved_cases": 0,
+      "final_observed_coverage": "48/48",
+      "final_selective_accuracy": "40/48"
+    },
+    {
+      "condition": "P2",
+      "initial_cases": 48,
+      "initial_terminal_decisions": 0,
+      "acquisition_requests": 48,
+      "resolved_continuations": 24,
+      "unresolved_cases": 24,
+      "final_observed_coverage": "24/48",
+      "final_selective_accuracy": "12/24"
+    }
+  ],
+  "unresolved_cases": 40,
+  "resolved_continuations": 40,
+  "final_observed_terminal_rows": 104,
+  "initial_total": 144,
+  "economic_sensitivity": {
+    "assigned_costs": [
+      0.5,
+      1,
+      2,
+      5
+    ],
+    "note": "hypothetical retrospective instructions, not monetary incentives"
+  },
+  "source_file_hashes": {
+    "results/v3/sgb48/scored_observations.json": "49a25191380ed6db771384f6919faa0ef52508b94722eafab30bef91e3ab4bae",
+    "benchmark/v3/ground_truth_controlled.json": "5afb2164bcc400afedaf3940cd135c357a133f0802fde11b29f4d6bb1738bd31",
+    "experiments/followup/acquisition_requests.jsonl": "628137e0361dc10c67da81a7aa0b03726995d7c4769a834f06fdc123ab8b7e65",
+    "experiments/followup/final_decisions.jsonl": "c3196a059bbe1f78b722b730ce1b18e01928c43f6b5f6ee435815496dc8b3b7b",
+    "experiments/followup/unresolved_cases.jsonl": "d9994afda7a399dbca5595ef655da9e22f16e14ec5bfadd66e2f5214c2f963d3"
+  }
+}
+
