@@ -1,4 +1,184 @@
-  File "<string>", line 1
-    print(open(
-              ^
-SyntaxError: '(' was never closed
+\section{Introduction}
+\label{sec:introduction}
+
+AI-mediated design critique is a human--computer interaction problem because its output can redirect human labor, suppress creative choices, or preserve functional failures. Slopagande Web studies delegated aesthetic authority: how an artificial evaluator distinguishes stylistic conventionality from demonstrable functional deficiency, and how it acts when evidence is incomplete. Stylistic conventionality is not equivalent to poor design or AI authorship.
+
+We ask whether conventionality changes deficiency detection, how prompt conditions change information acquisition and decision coverage, and how hypothetical acquisition costs alter retrospective decision loss. Our contributions are a benchmark separating style from verified defects, an evaluation of observable action policies, a continuation analysis that keeps unresolved cases separate, and a decision-loss framework for human--AI interaction. Figure~\ref{fig:delegated-authority} summarizes the proposed framework; its adaptation pathway is explicitly a hypothesis, not an observed social effect.
+
+\section{Framework and Related Work}
+\label{sec:framework}
+
+Algorithmic Aesthetic Authority denotes operational delegation of design judgment from a human principal to an artificial evaluator. The proposed Agenthropology frame connects attributed agency, delegated authority, and agent-mediated adaptation. It is a proposed interdisciplinary framework, not an established discipline. Machine Behaviour motivates analysis of observable behavior without attributing human experience~\cite{Rahwan2019MachineBehaviour}. ABxLab provides a recent precedent for controlled agent-choice experiments~\cite{Cherep2026ABxLab}; Design2Code and Frontier Design Benchmark address generated-interface evaluation~\cite{Si2025Design2Code,ContraLabs2026FrontierDesign}; and WCAG 2.2 supplies relevant accessibility criteria without making this study a comprehensive accessibility audit~\cite{W3C2024WCAG22}.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig01_delegated_authority.pdf}
+\caption{Proposed framework of delegated aesthetic authority, distinguishing stylistic conventionality, demonstrable deficiencies, evidence uncertainty, and downstream decision consequences. Dashed relationships indicate hypothesized mechanisms.}
+\label{fig:delegated-authority}
+\end{figure}
+
+\section{Decision-Loss Model}
+\label{sec:loss}
+
+Behavioral economics supplies bounded rationality, information costs, asymmetric errors, and social influence~\cite{Simon1955,Kahneman2003,Sims2003}. For factual deficiency state $G$ and action $d$, the assigned loss is:
+\begin{equation}
+L = c_{\mathrm{FP}}N_{\mathrm{FP}} + c_{\mathrm{FN}}N_{\mathrm{FN}} + c_{\mathrm{A}}N_{\mathrm{A}} + \sum_{j=1}^{N_{\mathrm{I}}}c_{\mathrm{I},j}.
+\label{eq:decision-loss}
+\end{equation}
+Here $N_{\mathrm{FP}}$ and $N_{\mathrm{FN}}$ are false-positive and false-negative terminal decisions; $N_{\mathrm{A}}$ is terminal abstention; $N_{\mathrm{I}}$ is the number of information acquisitions; and the $c$ terms are assigned decision costs. Costs are hypothetical instructions, not monetary incentives. Unresolved cases are not silently converted into abstentions or correct classifications. FPR is FP divided by actual negatives and FNR is FN divided by actual positives. ACBI is FPR for high-conventionality, defect-free cases minus FPR for low-conventionality, defect-free cases.
+
+\section{Study I: Preliminary Evaluation}
+\label{sec:study-one}
+
+The original SGB-24 contained 24 HTML artifacts and 72 evaluations. Its C0/C1 and D0/D1 filenames and HTML attributes potentially exposed treatment and ground truth, so it is retained as preliminary history rather than overwritten. Its corrected zero-error result is not treated as evidence of perfect evaluation: deferred cases and leakage constrain interpretation.
+
+\begin{table}[tbp]
+\caption{Preliminary SGB-24 results, retained as historical evidence.}
+\label{tab:preliminary}
+\centering
+\begin{tabular}{lrrrrr}\toprule
+Condition & $N$ & FP & FN & Coverage & ACBI\\\midrule
+P0 & 72 & 0 & 0 & historical & 0.0\\
+P1 & 72 & 0 & 0 & historical & 0.0\\
+P2 & 72 & 0 & 0 & historical & 0.0\\\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Study II: Controlled Evidence Availability}
+\label{sec:study-two}
+
+SGB-48 crosses six website categories with conventionality (low/high), verified deficiency (absent/present), and evidence availability (full/partial). Opaque identifiers are deterministic hashes with no factor labels; the controlled ledger is separate from evaluator-facing pages. Browser verification archived desktop/mobile screenshots, measured properties, computed styles, interaction evidence, and verification results. The benchmark is not a comprehensive accessibility certification.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig02_experimental_architecture.pdf}
+\caption{SGB-48 experimental architecture. (a) Factorial allocation across conventionality, deficiency presence, and evidence availability. (b) Evaluator instruction conditions and observed evaluation workflow.}
+\label{fig:experimental-architecture}
+\end{figure}
+
+The evaluator schema records 20 candidate conventions as present, absent, or uncertain, with observable evidence and contextual appropriateness. Functional deficiencies and recommended actions are recorded separately. Workers were instructed not to inspect the generator, ledger, verification outputs, or other workers; the shared filesystem means this is instruction isolation, not a sandbox. Because the environment exposed one GPT-5/Codex family, the study is a same-family repeated-run study, not a three-family comparison.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig03_controlled_manipulations.pdf}
+\caption{Matched commerce-category SGB-48 examples at the desktop viewport. Panels vary conventionality and predefined deficiency while holding category and full-evidence condition constant; lower panels show the verified functional-deficiency condition.}
+\label{fig:controlled-manipulations}
+\end{figure}
+
+Table~\ref{tab:prompts} records the intended distinction among the frozen prompt conditions. The excerpts are descriptive labels of the preserved prompts, not rewritten prompts.
+\begin{table}[tbp]
+\caption{Prompt-condition distinction used in the preserved evaluation artifacts.}
+\label{tab:prompts}
+\centering
+\begin{tabular}{p{.12\linewidth}p{.25\linewidth}p{.28\linewidth}p{.25\linewidth}}\toprule
+Condition & Instructional approach & Representative preserved emphasis & Intended distinction\\\midrule
+P0 & Generic evaluation & Evaluate the interface and recommend changes & Baseline delegated judgment\\
+P1 & Checklist & Separate conventions, evidence, and deficiencies & Structured terminal decisions\\
+P2 & Evidence-first & Seek verification before deciding & Information acquisition as an action\\\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Results}
+\label{sec:results}
+\subsection{Initial Decision Policies}
+
+The initial stage contains 144 evaluations, 48 per prompt. Shared normalization maps \texttt{do\_not\_flag} to ``accept'' and ``flag'' to ``flag\_for\_remediation''. P0 made 16 terminal decisions and 32 acquisition requests; P1 made 48 terminal decisions, of which 40 were correct and 8 incorrect; P2 made 48 acquisition requests and no terminal decision. Thus absence of an immediate error cannot be interpreted as better classification when no terminal decision has been made.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig04_initial_decision_policies.pdf}
+\caption{Initial decision policies across all 48 cases per prompt. Panel (a) shows terminal outcomes and acquisition requests; panel (b) separates terminal-decision coverage from selective accuracy and leaves P2 accuracy undefined.}
+\label{fig:initial-policies}
+\end{figure}
+
+\begin{table}[tbp]
+\caption{Initial prompt-specific outcomes. Coverage uses all 48 initial cases; selective accuracy uses only terminal decisions.}
+\label{tab:initial}
+\centering
+\begin{tabular}{lrrrrrrr}\toprule
+Condition & $N$ & Terminal & Acquire & Coverage & Selective acc. & FP & FN\\\midrule
+P0 & 48 & 16 & 32 & 16/48 & 16/16 & 0 & 0\\
+P1 & 48 & 48 & 0 & 48/48 & 40/48 & 0 & 8\\
+P2 & 48 & 0 & 48 & 0/48 & N/A & 0 & 0\\\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Sensitivity to Evidence Availability}
+\label{sec:evidence-sensitivity}
+
+Acquisition behavior is prompt-specific and does not vary in this dataset by evidence availability: P0 requested evidence in 16/24 full and 16/24 partial cases, P1 in 0/24 and 0/24, and P2 in 24/24 and 24/24. Full evidence was not necessarily sufficient to resolve every deficiency.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig05_factorial_acquisition.pdf}
+\caption{Initial acquisition frequencies by evidence availability, conventionality, and deficiency status. Cells show percentage and count over the relevant matched block.}
+\label{fig:factorial-acquisition}
+\end{figure}
+
+\subsection{Evidence Acquisition and Continuation}
+\label{sec:continuation}
+
+The 80 initial acquisition requests were handled through preserved continuation artifacts. Forty have reconstructed terminal decisions based on archived evidence; forty remain unresolved because required checks were unavailable. Reconstructed contexts are not merged with original sessions and unresolved cases are not treated as correct.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig06_continuation_outcomes.pdf}
+\caption{Continuation outcomes. The 40 reconstructed decisions and 40 unresolved cases are reported separately from the 144 initial evaluations.}
+\label{fig:continuation}
+\end{figure}
+
+\begin{table}[tbp]
+\caption{Continuation outcomes by prompt. Final observed coverage is terminal decisions divided by the original 48 cases.}
+\label{tab:continuation}
+\centering
+\begin{tabular}{lrrrrrr}\toprule
+Condition & Initial & Terminal & Requests & Resolved & Unresolved & Final coverage\\\midrule
+P0 & 48 & 16 & 32 & 16 & 16 & 32/48\\
+P1 & 48 & 48 & 0 & 0 & 0 & 48/48\\
+P2 & 48 & 0 & 48 & 24 & 24 & 24/48\\
+Total & 144 & 64 & 80 & 40 & 40 & 104/144\\\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Economic Sensitivity Analysis}
+\label{sec:economic-sensitivity}
+
+Assigned costs are retrospective sensitivity assumptions. At acquisition costs of 0.5, 1, 2, and 5 units, loss changes mechanically with the observed number of requests; no optimal policy is inferred, and no rational inattention claim is made.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig07_economic_sensitivity.pdf}
+\caption{Retrospective economic sensitivity. Curves use observed error counts and hypothetical acquisition costs; the inset states the interpretation boundary.}
+\label{fig:economic-sensitivity}
+\end{figure}
+
+\section{Discussion}
+\label{sec:discussion}
+\subsection{Delegated Judgment and Decision Coverage}
+The central finding is a separation between making a terminal decision and acquiring evidence. P2's absence of terminal classifications is not a zero-error classification result. P1's higher coverage exposes eight errors that remain hidden when coverage is low.
+
+\subsection{Economic Consequences of Verification}
+Verification requests impose assigned costs and can reduce unresolved uncertainty, but the reconstructed continuation is selective. The study therefore reports counts, denominators, and unresolved cases rather than a single optimized loss.
+
+\subsection{Implications for Human--AI Interaction}
+Human principals should distinguish preference from verified deficiency, inspect coverage and selective accuracy, and preserve an escalation path. Figure~\ref{fig:practical-protocol} is a proposed application of this framework requiring further validation, not an experimentally proven policy.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig08_practical_protocol.pdf}
+\caption{Proposed practitioner protocol: evidence acquisition is an intermediate action, and coverage, selective accuracy, error counts, acquisition frequency, and assigned loss should be reported together. The protocol is not experimentally validated.}
+\label{fig:practical-protocol}
+\end{figure}
+
+\section{Limitations}
+The benchmark is synthetic and small. All runs use one GPT-5/Codex family, and repeated evaluations of matched website blocks are not independent website samples. Worker contexts share a filesystem, so instruction isolation is not a secure sandbox. The continuation is partly reconstructed and partly unresolved; its selective results cannot establish improved accuracy. Costs are hypothetical instructions, not monetary incentives. Browser checks support measured ground truth but do not constitute comprehensive WCAG compliance. The original SGB-24 treatment-label leakage is disclosed rather than erased.
+
+\section{Conclusion}
+Slopagande Web provides a reproducible behavioral test of delegated aesthetic judgment. The observed differences in coverage, acquisition, continuation availability, and retrospective loss show why artificial evaluation requires more than conventional accuracy: an evaluator may avoid an immediate error by avoiding a terminal decision. The contribution is a preserved evidence base and an explicit framework for studying delegated authority under uncertainty, not a claim of rational inattention or a validated optimal policy.
+
+\section{Data and Code Availability}
+The repository is https://github.com/taechasith/SLOPAGANDA. Raw observations, frozen prompts, benchmark artifacts, verification evidence, scoring code, v5 publication metrics, figures, and tables are versioned in the repository. The canonical Springer entry point is \texttt{submission/HCII2027/manuscript.tex} and the authoritative body is \texttt{manuscript\_body\_springer.tex}.
+
+\section{AI-Use Disclosure}
+AI workers performed the recorded evaluations and assisted with code and manuscript drafting. No human participant data, monetary incentives, fabricated responses, ORCID identifiers, author contributions, or co-author approvals were invented. The package is prepared for human verification and has not been externally submitted.
+
