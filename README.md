@@ -9,7 +9,7 @@ Public repository: https://github.com/taechasith/Slopaganda
 
 ## Status
 
-The latest working revision is the HCII 2027 v4 package under `submission/HCII2027/`. It includes the opaque-ID SGB-48 follow-up, corrected scoring, 80 documented acquisition continuations (40 terminal reconstructed decisions and 40 unresolved cases), v4 analysis outputs, scientific audit files, and the six-page manuscript PDF. The continuation is explicitly partial and is not a claim that evidence acquisition improved accuracy. The PDF has been visually inspected, but official Springer CCIS template compliance remains a human verification gate because no local official template compiler was available.
+The latest working revision is the HCII 2027 v4 package under `submission/HCII2027/`. It includes the opaque-ID SGB-48 follow-up, corrected scoring, 80 documented acquisition continuations (40 terminal reconstructed decisions and 40 unresolved cases), v4 analysis outputs, scientific audit files, and a seven-page manuscript PDF compiled with the official `llncs.cls` and `splncs04.bst` files. The continuation is explicitly partial and is not a claim that evidence acquisition improved accuracy. The PDF has been visually inspected; final author-information and conference-eligibility checks remain human gates.
 
 This checkout now contains the executed v2.0 study. SGB-24 comprises 24 generated HTML pages, with 72 E1 evaluations, 48 E2 pilot evaluations, and 48 E3 pilot evaluations. Raw model responses, scored observations, metrics, figures, manuscript sources, PDF, and an independent review are included. The workers were separately recorded runs from the same GPT-5/Codex agent family; this is an AI-run behavioral study, not an independent multi-model or human-participant sample.
 
