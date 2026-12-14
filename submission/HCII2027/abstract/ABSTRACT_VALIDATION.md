@@ -5,7 +5,7 @@ Status: validated for author review; not submitted externally.
 ## Source and requirements
 
 - Source manuscript: `submission/HCII2027/manuscript.md` and verified analyses under `results/v4/`.
-- Source repository commit: `5ee8c0e`.
+- Source repository commit: `4a3ce9a`.
 - Official requirements: https://2027.hci.international/posters.html
 - HCII specifies an approximately 300-word poster proposal and asks for objective/relevance, approach, and results or current status. No mandatory initial proposal template is listed on the official poster page. The abstract body is 295 words, excluding title, author information, and keywords.
 
