@@ -7,7 +7,7 @@ Status: prepared for human verification; not submitted externally.
 | Check | Evidence | Status |
 |---|---|---|
 | Springer source | `manuscript.tex` with `llncs.cls`; `manuscript_body_springer.tex` is authoritative | Pass |
-| PDF | `manuscript.pdf`, compiled through the active pipeline | Pass; 10 pages |
+| PDF | `manuscript.pdf`, compiled through the active pipeline | Pass; 12 pages after adding 22 requested references; confirm page-limit fit |
 | Proposal | `proposal.md`, 294 body words, with objective, HCI relevance, approach, results, and contribution | Pass |
 | Figures | `fig01`--`fig08` PDF and 300-DPI PNG previews | Pass |
 | Tables | Five editable CSV publication tables generated from `results/v5/publication_metrics.json` | Pass |
