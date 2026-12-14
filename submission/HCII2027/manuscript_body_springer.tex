@@ -20,6 +20,8 @@ Algorithmic Aesthetic Authority denotes operational delegation of design judgmen
 \section{Decision-Loss Model}
 \label{sec:loss}
 
+Preference optimization and human-feedback training provide additional context for evaluator behavior~\cite{Christiano2017,Stiennon2020}. Alignment work also warns that misspecified objectives can produce behavior that diverges from the principal's intent~\cite{Kenton2021}. Chain-of-thought prompting is treated as an instruction technique, not as transparent access to internal reasoning~\cite{Wei2022}; risk taxonomies motivate reporting observable failure modes without inferring human-like motives~\cite{Weidinger2022}.
+
 Behavioral economics supplies bounded rationality, information costs, asymmetric errors, and social influence~\cite{Simon1955,Kahneman2003,Sims2003,TverskyKahneman1974,KahnemanTversky1979,ThalerSunstein2008}. The LLM evaluation layer is informed by work on instruction following, constitutional feedback, and repeated-game behavior~\cite{Ouyang2022,Bai2022,Akata2025}; these sources motivate studying observable decision policies rather than treating a model as a human participant. For factual deficiency state $G$ and action $d$, the assigned loss is:
 \begin{equation}
 L = c_{\mathrm{FP}}N_{\mathrm{FP}} + c_{\mathrm{FN}}N_{\mathrm{FN}} + c_{\mathrm{A}}N_{\mathrm{A}} + \sum_{j=1}^{N_{\mathrm{I}}}c_{\mathrm{I},j}.
