@@ -17,7 +17,7 @@ review. Official source: <https://2027.hci.international/posters.html>.
 ## Human gates before proposal or camera-ready submission
 
 - [ ] Confirm the author name exactly as it should appear in HCII and Springer systems.
-- [ ] Confirm the supplied institutional affiliation: School of Engineering, UTCC; leave ORCID blank unless confirmed.
+- [ ] Confirm the supplied shared affiliation: The Agenthropology Initiative, Faculty of Engineering, University of the Thai Chamber of Commerce, Bangkok, Thailand; leave ORCID blank unless confirmed.
 - [ ] Confirm that AGENTHROPOLOGY is presented as a research programme/framework, not as an institution or established discipline.
 - [ ] Confirm originality, prior-publication status, and absence of conflicting submissions under HCII/Springer policy.
 - [ ] Check every cited source and URL against the final manuscript claims and bibliography.

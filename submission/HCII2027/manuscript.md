@@ -1,14 +1,16 @@
-# Slopaganda: An Agenthropological Study of Delegated Aesthetic Authority and Behavioral Economics in AI-Mediated Web Design
+# Slopaganda: A Study of Delegated Aesthetic Authority and Behavioral Economics in AI-Mediated Web Design
 
 **Taechasith Kangkhuntod**  
-**School of Engineering, UTCC**  
-**AGENTHROPOLOGY**
+**Nantita Damrongpanawan**  
+**Manisara Barameechai**  
+**The Agenthropology Initiative, Faculty of Engineering, University of the Thai Chamber of Commerce, Bangkok, Thailand**  
+Corresponding author: tae.creativelab@gmail.com
 
 ### Abstract
-AI evaluators increasingly recommend interface changes for human principals. We study how delegated aesthetic judgment distinguishes stylistic convention from demonstrable defect, and how evaluators act when evidence is incomplete. The preliminary SGB-24 artifact produced 72 same-family GPT-5/Codex evaluations but exposed potential treatment-label leakage. SGB-48 therefore used opaque evaluator-facing identifiers, measured browser evidence, six categories, three binary factors, twenty convention indicators, and separately recorded functional defects. The 144 initial evaluations showed different acquisition policies across P0, P1, and P2. A reconstructed continuation supplied archived viewport evidence in 40 of 80 requests; 40 remained unresolved because the necessary evidence was unavailable. Initial terminal coverage was 33.3% for P0, 100% for P1, and 0% for P2. The continuation is not a completed accuracy comparison and does not establish that evidence acquisition improved classification. We position AGENTHROPOLOGY as a proposed framework, not an established discipline.
+AI evaluators increasingly recommend interface changes for human principals. We study how delegated aesthetic judgment distinguishes stylistic convention from demonstrable defect, and how evaluators act when evidence is incomplete. The preliminary SGB-24 artifact produced 72 same-family GPT-5/Codex evaluations but exposed potential treatment-label leakage. SGB-48 therefore used opaque evaluator-facing identifiers, measured browser evidence, six categories, three binary factors, twenty convention indicators, and separately recorded functional deficiencies. The 144 initial evaluations showed different acquisition policies across P0, P1, and P2. A reconstructed continuation supplied archived viewport evidence in 40 of 80 requests; 40 remained unresolved because the necessary evidence was unavailable. Initial terminal coverage was 33.3% for P0, 100% for P1, and 0% for P2. The continuation is not a completed accuracy comparison and does not establish that evidence acquisition improved classification. We frame the study as a proposed interdisciplinary investigation of delegated aesthetic authority and decision-making under uncertainty.
 
 
-**Keywords:** Human-AI Interaction; Behavioral Economics; AI Agents; Algorithmic Evaluation; Information Acquisition; Agenthropology; Web Accessibility
+**Keywords:** Human-AI Interaction; Behavioral Economics; AI Agents; Algorithmic Evaluation; Information Acquisition; Web Design Evaluation; Web Accessibility
 
 ### 1 Introduction
 AI-mediated design critique is a human-computer interaction problem because its output can redirect human labor, suppress creative choices, or preserve functional failures. “Slop” is often treated as a visual category, but stylistic conventionality is not equivalent to poor design or AI authorship. Our question is behavioral: under controlled evidence and instruction changes, do artificial evaluators make observable classification and remediation decisions that substitute easy stylistic cues for harder verification?

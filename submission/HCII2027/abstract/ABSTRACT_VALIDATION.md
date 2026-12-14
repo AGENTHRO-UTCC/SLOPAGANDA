@@ -2,12 +2,23 @@
 
 Status: validated for author review; not submitted externally.
 
+## Author metadata
+
+1. Taechasith Kangkhuntod — first and corresponding author
+2. Nantita Damrongpanawan — second author
+3. Manisara Barameechai — third author
+
+Shared affiliation: The Agenthropology Initiative, Faculty of Engineering,
+University of the Thai Chamber of Commerce, Bangkok, Thailand.
+
+Corresponding email: tae.creativelab@gmail.com
+
 ## Source and requirements
 
 - Source manuscript: `submission/HCII2027/manuscript.md` and verified analyses under `results/v4/`.
 - Source repository commit: `4a3ce9a`.
 - Official requirements: https://2027.hci.international/posters.html
-- HCII specifies an approximately 300-word poster proposal and asks for objective/relevance, approach, and results or current status. No mandatory initial proposal template is listed on the official poster page. The abstract body is 295 words, excluding title, author information, and keywords.
+- HCII specifies an approximately 300-word poster proposal and asks for objective/relevance, approach, and results or current status. No mandatory initial proposal template is listed on the official poster page. The abstract body is 293 words, excluding title, author information, and keywords.
 
 ## Numerical-claim audit
 
@@ -33,6 +44,6 @@ Status: validated for author review; not submitted externally.
 
 ## Remaining author checks
 
-- Confirm the corresponding email and School of Engineering, UTCC affiliation before submission.
+- Confirm the corresponding email and shared affiliation before submission.
 - Confirm the portal accepts the supplied abstract text and author metadata.
 - Submit manually; no conference submission was performed by this workflow.

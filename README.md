@@ -1,9 +1,11 @@
 
 # Slopaganda: The Behavioral Economics of Algorithmic Aesthetic Judgment
 
-An Agenthropological experiment on heuristic substitution, delegated authority, and incentive-driven bias in AI web-design evaluation.
+An experiment on heuristic substitution, delegated authority, and incentive-driven bias in AI web-design evaluation.
 
-Author: Taechasith Kangkhuntod
+Authors: Taechasith Kangkhuntod; Nantita Damrongpanawan; Manisara Barameechai
+Affiliation: The Agenthropology Initiative, Faculty of Engineering, University of the Thai Chamber of Commerce, Bangkok, Thailand
+Corresponding author: tae.creativelab@gmail.com
 Research programme: AGENTHROPOLOGY
 Public repository: https://github.com/taechasith/Slopaganda
 

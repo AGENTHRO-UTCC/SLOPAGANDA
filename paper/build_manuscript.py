@@ -35,9 +35,11 @@ def main():
         s0=e3.get(f"{p}_S0",{}).get("positive_rate",0); s1=e3.get(f"{p}_S1",{}).get("positive_rate",0); sis.append(f"{p}: {pct(s1-s0)}")
     md=f'''# Slopaganda: The Behavioral Economics of Algorithmic Aesthetic Judgment
 
-## An Agenthropological Experiment on Heuristic Substitution, Delegated Authority, and Incentive-Driven Bias in AI Web Design Evaluation
+## An Experiment on Heuristic Substitution, Delegated Authority, and Incentive-Driven Bias in AI Web Design Evaluation
 
-**Author:** Taechasith Kangkhuntod  
+**Authors:** Taechasith Kangkhuntod; Nantita Damrongpanawan; Manisara Barameechai  
+**Affiliation:** The Agenthropology Initiative, Faculty of Engineering, University of the Thai Chamber of Commerce, Bangkok, Thailand  
+**Corresponding author:** tae.creativelab@gmail.com  
 **Research programme:** AGENTHROPOLOGY
 
 ## Abstract
@@ -124,6 +126,8 @@ See `paper/references.bib` for the verified bibliography and publication-type di
 '''
     (ROOT/"paper/manuscript.md").write_text(md,encoding="utf-8")
     tex='''\\documentclass[11pt]{article}\n\\usepackage[margin=1in]{geometry}\n\\usepackage{booktabs}\n\\usepackage{longtable}\n\\usepackage[T1]{fontenc}\n\\usepackage{hyperref}\n\\title{Slopaganda: The Behavioral Economics of Algorithmic Aesthetic Judgment\\\\\\large An Agenthropological Experiment on Heuristic Substitution, Delegated Authority, and Incentive-Driven Bias in AI Web Design Evaluation}\n\\author{Taechasith Kangkhuntod\\\\AGENTHROPOLOGY}\n\\date{December 14, 2026}\n\\begin{document}\n\\maketitle\n\\input{manuscript_body.tex}\n\\end{document}\n'''
+    tex=tex.replace("An Agenthropological Experiment", "An Experiment")
+    tex=tex.replace("\\author{Taechasith Kangkhuntod\\\\AGENTHROPOLOGY}", "\\author{Taechasith Kangkhuntod\\\\Nantita Damrongpanawan\\\\Manisara Barameechai\\\\The Agenthropology Initiative, Faculty of Engineering, University of the Thai Chamber of Commerce, Bangkok, Thailand\\\\\\texttt{tae.creativelab@gmail.com}}")
     (ROOT/"paper/manuscript.tex").write_text(tex,encoding="utf-8")
     (ROOT/"paper/manuscript_body.tex").write_text(markdown_to_tex(md),encoding="utf-8")
     print("built manuscript.md, manuscript.tex, manuscript_body.tex")
