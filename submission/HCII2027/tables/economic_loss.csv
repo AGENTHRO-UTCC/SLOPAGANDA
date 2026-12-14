@@ -1,1 +1,13 @@
-)^²Ϊβ	bνb+µ¶¬{®)®)νm«λ†ϊαιά΅Χ¨¥ιÒΚ{ZΔJλΆΌ²w―z·%ΆΗ
+prompt,assigned_cost,decision_loss,interpretation
+P0,0.5,16.0,retrospective hypothetical sensitivity
+P0,1,32,retrospective hypothetical sensitivity
+P0,2,64,retrospective hypothetical sensitivity
+P0,5,160,retrospective hypothetical sensitivity
+P1,0.5,16.0,retrospective hypothetical sensitivity
+P1,1,16,retrospective hypothetical sensitivity
+P1,2,16,retrospective hypothetical sensitivity
+P1,5,16,retrospective hypothetical sensitivity
+P2,0.5,24.0,retrospective hypothetical sensitivity
+P2,1,48,retrospective hypothetical sensitivity
+P2,2,96,retrospective hypothetical sensitivity
+P2,5,240,retrospective hypothetical sensitivity

@@ -35,4 +35,3 @@ review. Official source: <https://2027.hci.international/posters.html>.
 - Poster extended abstract: typically 6 pages, minimum 4 and maximum 11.
 - Camera-ready: editable LaTeX or DOCX plus PDF.
 - Review: at least two independent reviewers; single-blind.
-

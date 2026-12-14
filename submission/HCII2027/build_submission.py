@@ -38,4 +38,3 @@ def main():
     print("Built v5 publication metrics, figures, tables, Springer manuscript, and abstract exports.")
 
 if __name__ == "__main__": main()
-

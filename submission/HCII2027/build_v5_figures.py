@@ -144,4 +144,3 @@ def main():
     (ROOT/"results/v5").mkdir(exist_ok=True); (ROOT/"results/v5/publication_metrics.json").write_text(json.dumps(publication,indent=2)+"\n",encoding="utf-8")
     print(json.dumps({"initial":len(initial),"resolved":len(resolved),"unresolved":len(unresolved),"figures":8},indent=2))
 if __name__=="__main__": main()
-

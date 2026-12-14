@@ -19,4 +19,3 @@ is not asserted to be an established academic discipline.
 These fields must be completed or explicitly confirmed by the researcher
 before submission. No value has been inferred from repository metadata,
 third-party affiliations, or the cited literature.
-

@@ -1,1 +1,4 @@
-)^²Ϊβ	bνb+µ¶¬{®)®)νm«λ†ϊαιά΅Χ¨¥ιÒΚ{ZΔJλΆΌ²w―z·%ΆΗ
+condition,initial_cases,initial_terminal_decisions,acquisition_requests,resolved_continuations,unresolved_cases,final_observed_coverage,final_selective_accuracy
+P0,48,16,32,16,16,32/48,20/32
+P1,48,48,0,0,0,48/48,40/48
+P2,48,0,48,24,24,24/48,12/24

@@ -22,4 +22,3 @@ The package reports 144 initial evaluations, 80 acquisition requests, 40 reconst
 ## Human gates
 
 The researcher must confirm author identity and affiliation, originality and publication status, exact HCII track requirements, final visual rendering, and portal metadata. This file is not formal peer review. No external submission was performed.
-

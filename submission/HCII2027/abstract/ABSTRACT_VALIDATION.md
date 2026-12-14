@@ -47,4 +47,3 @@ Corresponding email: tae.creativelab@gmail.com
 - Confirm the corresponding email and shared affiliation before submission.
 - Confirm the portal accepts the supplied abstract text and author metadata.
 - Submit manually; no conference submission was performed by this workflow.
-

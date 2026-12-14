@@ -9,4 +9,3 @@ The completed follow-up contains 144 initial evaluations. P0 made 16/48 terminal
 The contribution to HCI is a transparent framework for delegated aesthetic authority, uncertainty, coverage, selective accuracy, and verification cost. Results are exploratory, synthetic, and limited to one model family; they do not demonstrate rational inattention, an optimal policy, or superiority of evidence-seeking. The package preserves raw observations and supports human verification and replication.
 
 Word count (body only): 284
-
