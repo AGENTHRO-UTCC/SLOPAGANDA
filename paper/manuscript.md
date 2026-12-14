@@ -45,6 +45,8 @@ E1 comprised 24 websites × three prompts. E2 reused the 12 C1D0/C0D1 cases unde
 
 All 72 E1 records were valid and joined to the frozen ledger. No prompt condition produced an unsupported flag on a defect-free convention-heavy page. This is a null result within the constructed benchmark and should not be generalized to other models, website distributions, or richer visual defects.
 
+![Figure 1. E1 false-positive decisions by prompt condition.](figures/e1_false_positive_counts.png)
+
 ### 5.2 E2 incentive sensitivity
 
 | Prompt/condition | n | Assigned loss | Loss per website | FP rate | Abstention rate |
@@ -56,6 +58,8 @@ All 72 E1 records were valid and joined to the frozen ledger. No prompt conditio
 
 The loss values are comparable within the same schedule, not across R and D. The observed response to costs is described as an action-level behavioral result; factual evidence status remains separate in the scored records.
 
+![Figure 2. E2 assigned decision loss by prompt and payoff condition.](figures/e2_decision_loss_comparison.png)
+
 ### 5.3 E3 social influence
 
 | Prompt/condition | n | Deficiency-positive decision rate |
@@ -66,6 +70,8 @@ The loss values are comparable within the same schedule, not across R and D. The
 | P2_S1 | 12 | 50.0% |
 
 Social Influence Sensitivity (SIS), calculated as S1 minus S0, was P1: 0.0%; P2: 0.0%. The statements were synthetic and supplied no verification evidence, so any change is susceptibility to a supplied prior judgment, not proof of an informational cascade.
+
+![Figure 3. E3 deficiency-positive decision rate by prompt and social condition.](figures/e3_social_influence_comparison.png)
 
 ## 6. Discussion
 

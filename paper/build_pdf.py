@@ -7,6 +7,7 @@ from reportlab.lib.pagesizes import letter
 from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
 from reportlab.lib.units import inch
 from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, PageBreak
+from reportlab.platypus import Image
 
 ROOT=Path(__file__).resolve().parents[1]
 def main():
@@ -17,6 +18,9 @@ def main():
         if line.startswith("# "): story.append(Paragraph(escape(line[2:]),styles["Title2"])); continue
         if line.startswith("## "): story.append(Paragraph(escape(line[3:]),styles["H2x"])); continue
         if line.startswith("### "): story.append(Paragraph(escape(line[4:]),styles["Heading3"])); continue
+        if line.startswith("!["):
+            image_path=line.split("](",1)[1].rstrip(")")
+            story.append(Image(str(ROOT/"paper"/image_path), width=6.5*inch, height=3.43*inch)); story.append(Spacer(1,8)); continue
         if not line.strip(): story.append(Spacer(1,5)); continue
         if line.startswith("|"): story.append(Paragraph(escape(line.replace("|","   ")),styles["Bodyx"])); continue
         text=line.replace("**","<b>",1).replace("**","</b>",1).replace("`","")
