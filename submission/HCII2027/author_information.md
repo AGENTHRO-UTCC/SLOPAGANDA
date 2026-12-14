@@ -3,7 +3,7 @@
 ## Confirmed for the submission record
 
 - **Authors (order):** Taechasith Kangkhuntod; Nantita Damrongpanawan; Manisara Barameechai
-- **Shared affiliation:** The Agenthropology Initiative, Faculty of Engineering, University of the Thai Chamber of Commerce, Bangkok, Thailand
+- **Shared affiliation:** UTCC Agenthropology Initiative, Faculty of Engineering, University of the Thai Chamber of Commerce, Bangkok, Thailand
 - **Research programme:** AGENTHROPOLOGY
 - **Corresponding email:** tae.creativelab@gmail.com
 
