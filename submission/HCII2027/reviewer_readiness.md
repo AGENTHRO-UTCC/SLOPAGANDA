@@ -1,1 +1,4 @@
-)^²Ϊβ	bνb+µ¶¬{®)®)νm«λ†ϊαιά΅Χ¨¥ιÒΚ{ZΔJλΆΌ²w―z·%ΆΗ
+  File "<string>", line 1
+    print(open(
+              ^
+SyntaxError: '(' was never closed
