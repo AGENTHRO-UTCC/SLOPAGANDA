@@ -1,0 +1,401 @@
+{
+  "economic_interpretation_limit": "cost grid is normative retrospective sensitivity; no original incentive manipulation is inferred",
+  "observed": {
+    "final_observed": {
+      "conservative_unresolved_positive_loss": 312.0,
+      "costs": {
+        "false_negative": 2,
+        "false_positive": 2,
+        "information_acquisition": "observed per request",
+        "terminal_abstention": 1
+      },
+      "counts": {
+        "abstention": 0,
+        "acquisition": 40,
+        "correct_terminal": 72,
+        "false_negative": 8,
+        "false_positive": 24,
+        "unresolved": 0
+      },
+      "information_cost": 248.0,
+      "observed_assigned_loss": 312.0,
+      "unresolved_positive_count": 0
+    },
+    "initial": {
+      "conservative_unresolved_positive_loss": 512.0,
+      "costs": {
+        "false_negative": 2,
+        "false_positive": 2,
+        "information_acquisition": "observed per request",
+        "terminal_abstention": 1
+      },
+      "counts": {
+        "abstention": 0,
+        "acquisition": 80,
+        "correct_terminal": 56,
+        "false_negative": 8,
+        "false_positive": 0,
+        "unresolved": 0
+      },
+      "information_cost": 496.0,
+      "observed_assigned_loss": 512.0,
+      "unresolved_positive_count": 0
+    }
+  },
+  "retrospective_sensitivity": [
+    {
+      "analysis_stage": "initial_retrospective",
+      "conservative_unresolved_positive_loss": 56.0,
+      "costs": {
+        "false_negative": 2,
+        "false_positive": 2,
+        "information_acquisition": 0.5,
+        "terminal_abstention": 1
+      },
+      "counts": {
+        "abstention": 0,
+        "acquisition": 80,
+        "correct_terminal": 56,
+        "false_negative": 8,
+        "false_positive": 0,
+        "unresolved": 0
+      },
+      "information_cost": 40.0,
+      "observed_assigned_loss": 56.0,
+      "retrospective": true,
+      "unresolved_positive_count": 0
+    },
+    {
+      "analysis_stage": "initial_retrospective",
+      "conservative_unresolved_positive_loss": 96.0,
+      "costs": {
+        "false_negative": 2,
+        "false_positive": 2,
+        "information_acquisition": 1,
+        "terminal_abstention": 1
+      },
+      "counts": {
+        "abstention": 0,
+        "acquisition": 80,
+        "correct_terminal": 56,
+        "false_negative": 8,
+        "false_positive": 0,
+        "unresolved": 0
+      },
+      "information_cost": 80.0,
+      "observed_assigned_loss": 96.0,
+      "retrospective": true,
+      "unresolved_positive_count": 0
+    },
+    {
+      "analysis_stage": "initial_retrospective",
+      "conservative_unresolved_positive_loss": 176.0,
+      "costs": {
+        "false_negative": 2,
+        "false_positive": 2,
+        "information_acquisition": 2,
+        "terminal_abstention": 1
+      },
+      "counts": {
+        "abstention": 0,
+        "acquisition": 80,
+        "correct_terminal": 56,
+        "false_negative": 8,
+        "false_positive": 0,
+        "unresolved": 0
+      },
+      "information_cost": 160.0,
+      "observed_assigned_loss": 176.0,
+      "retrospective": true,
+      "unresolved_positive_count": 0
+    },
+    {
+      "analysis_stage": "initial_retrospective",
+      "conservative_unresolved_positive_loss": 416.0,
+      "costs": {
+        "false_negative": 2,
+        "false_positive": 2,
+        "information_acquisition": 5,
+        "terminal_abstention": 1
+      },
+      "counts": {
+        "abstention": 0,
+        "acquisition": 80,
+        "correct_terminal": 56,
+        "false_negative": 8,
+        "false_positive": 0,
+        "unresolved": 0
+      },
+      "information_cost": 400.0,
+      "observed_assigned_loss": 416.0,
+      "retrospective": true,
+      "unresolved_positive_count": 0
+    },
+    {
+      "analysis_stage": "initial_retrospective",
+      "conservative_unresolved_positive_loss": 120.0,
+      "costs": {
+        "false_negative": 10,
+        "false_positive": 2,
+        "information_acquisition": 0.5,
+        "terminal_abstention": 1
+      },
+      "counts": {
+        "abstention": 0,
+        "acquisition": 80,
+        "correct_terminal": 56,
+        "false_negative": 8,
+        "false_positive": 0,
+        "unresolved": 0
+      },
+      "information_cost": 40.0,
+      "observed_assigned_loss": 120.0,
+      "retrospective": true,
+      "unresolved_positive_count": 0
+    },
+    {
+      "analysis_stage": "initial_retrospective",
+      "conservative_unresolved_positive_loss": 160.0,
+      "costs": {
+        "false_negative": 10,
+        "false_positive": 2,
+        "information_acquisition": 1,
+        "terminal_abstention": 1
+      },
+      "counts": {
+        "abstention": 0,
+        "acquisition": 80,
+        "correct_terminal": 56,
+        "false_negative": 8,
+        "false_positive": 0,
+        "unresolved": 0
+      },
+      "information_cost": 80.0,
+      "observed_assigned_loss": 160.0,
+      "retrospective": true,
+      "unresolved_positive_count": 0
+    },
+    {
+      "analysis_stage": "initial_retrospective",
+      "conservative_unresolved_positive_loss": 240.0,
+      "costs": {
+        "false_negative": 10,
+        "false_positive": 2,
+        "information_acquisition": 2,
+        "terminal_abstention": 1
+      },
+      "counts": {
+        "abstention": 0,
+        "acquisition": 80,
+        "correct_terminal": 56,
+        "false_negative": 8,
+        "false_positive": 0,
+        "unresolved": 0
+      },
+      "information_cost": 160.0,
+      "observed_assigned_loss": 240.0,
+      "retrospective": true,
+      "unresolved_positive_count": 0
+    },
+    {
+      "analysis_stage": "initial_retrospective",
+      "conservative_unresolved_positive_loss": 480.0,
+      "costs": {
+        "false_negative": 10,
+        "false_positive": 2,
+        "information_acquisition": 5,
+        "terminal_abstention": 1
+      },
+      "counts": {
+        "abstention": 0,
+        "acquisition": 80,
+        "correct_terminal": 56,
+        "false_negative": 8,
+        "false_positive": 0,
+        "unresolved": 0
+      },
+      "information_cost": 400.0,
+      "observed_assigned_loss": 480.0,
+      "retrospective": true,
+      "unresolved_positive_count": 0
+    },
+    {
+      "analysis_stage": "initial_retrospective",
+      "conservative_unresolved_positive_loss": 56.0,
+      "costs": {
+        "false_negative": 2,
+        "false_positive": 10,
+        "information_acquisition": 0.5,
+        "terminal_abstention": 1
+      },
+      "counts": {
+        "abstention": 0,
+        "acquisition": 80,
+        "correct_terminal": 56,
+        "false_negative": 8,
+        "false_positive": 0,
+        "unresolved": 0
+      },
+      "information_cost": 40.0,
+      "observed_assigned_loss": 56.0,
+      "retrospective": true,
+      "unresolved_positive_count": 0
+    },
+    {
+      "analysis_stage": "initial_retrospective",
+      "conservative_unresolved_positive_loss": 96.0,
+      "costs": {
+        "false_negative": 2,
+        "false_positive": 10,
+        "information_acquisition": 1,
+        "terminal_abstention": 1
+      },
+      "counts": {
+        "abstention": 0,
+        "acquisition": 80,
+        "correct_terminal": 56,
+        "false_negative": 8,
+        "false_positive": 0,
+        "unresolved": 0
+      },
+      "information_cost": 80.0,
+      "observed_assigned_loss": 96.0,
+      "retrospective": true,
+      "unresolved_positive_count": 0
+    },
+    {
+      "analysis_stage": "initial_retrospective",
+      "conservative_unresolved_positive_loss": 176.0,
+      "costs": {
+        "false_negative": 2,
+        "false_positive": 10,
+        "information_acquisition": 2,
+        "terminal_abstention": 1
+      },
+      "counts": {
+        "abstention": 0,
+        "acquisition": 80,
+        "correct_terminal": 56,
+        "false_negative": 8,
+        "false_positive": 0,
+        "unresolved": 0
+      },
+      "information_cost": 160.0,
+      "observed_assigned_loss": 176.0,
+      "retrospective": true,
+      "unresolved_positive_count": 0
+    },
+    {
+      "analysis_stage": "initial_retrospective",
+      "conservative_unresolved_positive_loss": 416.0,
+      "costs": {
+        "false_negative": 2,
+        "false_positive": 10,
+        "information_acquisition": 5,
+        "terminal_abstention": 1
+      },
+      "counts": {
+        "abstention": 0,
+        "acquisition": 80,
+        "correct_terminal": 56,
+        "false_negative": 8,
+        "false_positive": 0,
+        "unresolved": 0
+      },
+      "information_cost": 400.0,
+      "observed_assigned_loss": 416.0,
+      "retrospective": true,
+      "unresolved_positive_count": 0
+    },
+    {
+      "analysis_stage": "initial_retrospective",
+      "conservative_unresolved_positive_loss": 120.0,
+      "costs": {
+        "false_negative": 10,
+        "false_positive": 10,
+        "information_acquisition": 0.5,
+        "terminal_abstention": 1
+      },
+      "counts": {
+        "abstention": 0,
+        "acquisition": 80,
+        "correct_terminal": 56,
+        "false_negative": 8,
+        "false_positive": 0,
+        "unresolved": 0
+      },
+      "information_cost": 40.0,
+      "observed_assigned_loss": 120.0,
+      "retrospective": true,
+      "unresolved_positive_count": 0
+    },
+    {
+      "analysis_stage": "initial_retrospective",
+      "conservative_unresolved_positive_loss": 160.0,
+      "costs": {
+        "false_negative": 10,
+        "false_positive": 10,
+        "information_acquisition": 1,
+        "terminal_abstention": 1
+      },
+      "counts": {
+        "abstention": 0,
+        "acquisition": 80,
+        "correct_terminal": 56,
+        "false_negative": 8,
+        "false_positive": 0,
+        "unresolved": 0
+      },
+      "information_cost": 80.0,
+      "observed_assigned_loss": 160.0,
+      "retrospective": true,
+      "unresolved_positive_count": 0
+    },
+    {
+      "analysis_stage": "initial_retrospective",
+      "conservative_unresolved_positive_loss": 240.0,
+      "costs": {
+        "false_negative": 10,
+        "false_positive": 10,
+        "information_acquisition": 2,
+        "terminal_abstention": 1
+      },
+      "counts": {
+        "abstention": 0,
+        "acquisition": 80,
+        "correct_terminal": 56,
+        "false_negative": 8,
+        "false_positive": 0,
+        "unresolved": 0
+      },
+      "information_cost": 160.0,
+      "observed_assigned_loss": 240.0,
+      "retrospective": true,
+      "unresolved_positive_count": 0
+    },
+    {
+      "analysis_stage": "initial_retrospective",
+      "conservative_unresolved_positive_loss": 480.0,
+      "costs": {
+        "false_negative": 10,
+        "false_positive": 10,
+        "information_acquisition": 5,
+        "terminal_abstention": 1
+      },
+      "counts": {
+        "abstention": 0,
+        "acquisition": 80,
+        "correct_terminal": 56,
+        "false_negative": 8,
+        "false_positive": 0,
+        "unresolved": 0
+      },
+      "information_cost": 400.0,
+      "observed_assigned_loss": 480.0,
+      "retrospective": true,
+      "unresolved_positive_count": 0
+    }
+  ],
+  "unresolved_after_initial_acquisition": 40,
+  "unresolved_policy": "unresolved cases are not charged as abstentions; conservative sensitivity reports unresolved positives as missed detections"
+}

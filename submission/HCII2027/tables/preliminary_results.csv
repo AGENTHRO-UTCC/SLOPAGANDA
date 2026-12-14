@@ -1,0 +1,4 @@
+prompt,n,actual_positive_n,actual_negative_n,false_positive_count,false_negative_count,FPR,FNR,action_selection_accuracy,ACBI
+P0,24,12,12,0,0,0.0,0.0,1.0,0.0
+P1,24,12,12,0,0,0.0,0.0,1.0,0.0
+P2,24,12,12,0,0,0.0,0.0,1.0,0.0

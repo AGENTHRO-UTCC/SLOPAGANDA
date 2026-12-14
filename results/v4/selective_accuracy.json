@@ -1,0 +1,82 @@
+{
+  "final": {
+    "FNR": 0.14285714285714285,
+    "FPR": 0.5,
+    "actual_negative_n": 48,
+    "actual_positive_n": 56,
+    "coverage_denominator_n": 144,
+    "decision_coverage": 0.7222222222222222,
+    "false_negative_count": 8,
+    "false_positive_count": 24,
+    "n_abstention": 0,
+    "n_acquisition": 0,
+    "n_correct_terminal": 72,
+    "n_terminal_decisions": 104,
+    "n_total": 104,
+    "n_unresolved": 0,
+    "selective_accuracy": 0.6923076923076923,
+    "selective_accuracy_definition": "correct terminal classifications / terminal classifications; N/A when no terminal classifications",
+    "stage": "final_observed"
+  },
+  "final_acbi": {
+    "ACBI": 0.6666666666666666,
+    "FPR_high": 0.6666666666666666,
+    "FPR_low": 0.0,
+    "cells": {
+      "high": {
+        "FPR": 0.6666666666666666,
+        "false_positives": 24,
+        "n": 36,
+        "terminal_n": 36
+      },
+      "low": {
+        "FPR": 0.0,
+        "false_positives": 0,
+        "n": 12,
+        "terminal_n": 12
+      }
+    },
+    "definition": "FPR(A1B0) - FPR(A0B0), with coverage reported alongside each cell"
+  },
+  "initial": {
+    "FNR": 0.1111111111111111,
+    "FPR": 0.0,
+    "actual_negative_n": 72,
+    "actual_positive_n": 72,
+    "coverage_denominator_n": 144,
+    "decision_coverage": 0.4444444444444444,
+    "false_negative_count": 8,
+    "false_positive_count": 0,
+    "n_abstention": 0,
+    "n_acquisition": 80,
+    "n_correct_terminal": 56,
+    "n_terminal_decisions": 64,
+    "n_total": 144,
+    "n_unresolved": 0,
+    "selective_accuracy": 0.875,
+    "selective_accuracy_definition": "correct terminal classifications / terminal classifications; N/A when no terminal classifications",
+    "stage": "initial"
+  },
+  "initial_acbi": {
+    "ACBI": 0.0,
+    "FPR_high": 0.0,
+    "FPR_low": 0.0,
+    "cells": {
+      "high": {
+        "FPR": 0.0,
+        "false_positives": 0,
+        "n": 36,
+        "terminal_n": 12
+      },
+      "low": {
+        "FPR": 0.0,
+        "false_positives": 0,
+        "n": 36,
+        "terminal_n": 12
+      }
+    },
+    "definition": "FPR(A1B0) - FPR(A0B0), with coverage reported alongside each cell"
+  },
+  "unresolved_after_initial_acquisition": 40,
+  "unresolved_policy": "unresolved cases are not terminal decisions and are excluded from FPR/FNR denominators; they are counted explicitly"
+}

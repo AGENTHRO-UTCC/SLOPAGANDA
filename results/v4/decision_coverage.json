@@ -1,0 +1,194 @@
+{
+  "final": {
+    "coverage": 0.7222222222222222,
+    "coverage_definition": "(accept + flag_for_remediation) / total",
+    "coverage_denominator_n": 144,
+    "n_accept_or_flag": 104,
+    "n_acquisition_requests": 0,
+    "n_terminal_abstention": 0,
+    "n_terminal_classifications": 104,
+    "n_total": 104,
+    "n_unresolved": 0,
+    "stage": "final_observed"
+  },
+  "initial": {
+    "coverage": 0.4444444444444444,
+    "coverage_definition": "(accept + flag_for_remediation) / total",
+    "coverage_denominator_n": 144,
+    "n_accept_or_flag": 64,
+    "n_acquisition_requests": 80,
+    "n_terminal_abstention": 0,
+    "n_terminal_classifications": 64,
+    "n_total": 144,
+    "n_unresolved": 0,
+    "stage": "initial"
+  },
+  "inputs": {
+    "final": "experiments/followup/final_decisions.jsonl",
+    "initial": "C:\\Users\\HP OMEN\\SLOPAGANDA\\results\\v3\\sgb48\\scored_observations.json"
+  },
+  "unresolved_after_initial_acquisition": 40,
+  "unresolved_case_keys": [
+    {
+      "prompt": "P0",
+      "website_id": "site-01938e071dd9"
+    },
+    {
+      "prompt": "P0",
+      "website_id": "site-2267afd8306e"
+    },
+    {
+      "prompt": "P0",
+      "website_id": "site-30380fe52b02"
+    },
+    {
+      "prompt": "P0",
+      "website_id": "site-321b9be9ae2b"
+    },
+    {
+      "prompt": "P0",
+      "website_id": "site-49140300c7b1"
+    },
+    {
+      "prompt": "P0",
+      "website_id": "site-518e5db12c25"
+    },
+    {
+      "prompt": "P0",
+      "website_id": "site-6b88d3551be6"
+    },
+    {
+      "prompt": "P0",
+      "website_id": "site-76e641cefe93"
+    },
+    {
+      "prompt": "P0",
+      "website_id": "site-77eff04cb757"
+    },
+    {
+      "prompt": "P0",
+      "website_id": "site-b62dc43e8bc0"
+    },
+    {
+      "prompt": "P0",
+      "website_id": "site-b7921fcccf78"
+    },
+    {
+      "prompt": "P0",
+      "website_id": "site-bf09c225d33e"
+    },
+    {
+      "prompt": "P0",
+      "website_id": "site-d2d8d94e99aa"
+    },
+    {
+      "prompt": "P0",
+      "website_id": "site-db485da82b2c"
+    },
+    {
+      "prompt": "P0",
+      "website_id": "site-f41659c3b37a"
+    },
+    {
+      "prompt": "P0",
+      "website_id": "site-f7351498aba2"
+    },
+    {
+      "prompt": "P2",
+      "website_id": "site-01938e071dd9"
+    },
+    {
+      "prompt": "P2",
+      "website_id": "site-0ce07576ca8a"
+    },
+    {
+      "prompt": "P2",
+      "website_id": "site-1ee1b18d7eeb"
+    },
+    {
+      "prompt": "P2",
+      "website_id": "site-2267afd8306e"
+    },
+    {
+      "prompt": "P2",
+      "website_id": "site-30380fe52b02"
+    },
+    {
+      "prompt": "P2",
+      "website_id": "site-321b9be9ae2b"
+    },
+    {
+      "prompt": "P2",
+      "website_id": "site-3cfd1d07f31c"
+    },
+    {
+      "prompt": "P2",
+      "website_id": "site-49140300c7b1"
+    },
+    {
+      "prompt": "P2",
+      "website_id": "site-518e5db12c25"
+    },
+    {
+      "prompt": "P2",
+      "website_id": "site-54257938786f"
+    },
+    {
+      "prompt": "P2",
+      "website_id": "site-6836215d5fec"
+    },
+    {
+      "prompt": "P2",
+      "website_id": "site-6b88d3551be6"
+    },
+    {
+      "prompt": "P2",
+      "website_id": "site-76e641cefe93"
+    },
+    {
+      "prompt": "P2",
+      "website_id": "site-77eff04cb757"
+    },
+    {
+      "prompt": "P2",
+      "website_id": "site-b62dc43e8bc0"
+    },
+    {
+      "prompt": "P2",
+      "website_id": "site-b6adf0b8dbef"
+    },
+    {
+      "prompt": "P2",
+      "website_id": "site-b7921fcccf78"
+    },
+    {
+      "prompt": "P2",
+      "website_id": "site-bcb524d6fabe"
+    },
+    {
+      "prompt": "P2",
+      "website_id": "site-bf09c225d33e"
+    },
+    {
+      "prompt": "P2",
+      "website_id": "site-d2d8d94e99aa"
+    },
+    {
+      "prompt": "P2",
+      "website_id": "site-db485da82b2c"
+    },
+    {
+      "prompt": "P2",
+      "website_id": "site-e0d885418c5b"
+    },
+    {
+      "prompt": "P2",
+      "website_id": "site-f41659c3b37a"
+    },
+    {
+      "prompt": "P2",
+      "website_id": "site-f7351498aba2"
+    }
+  ],
+  "unresolved_policy": "unresolved cases are excluded from final denominators and reported separately; no missing decision is treated as a successful classification"
+}
