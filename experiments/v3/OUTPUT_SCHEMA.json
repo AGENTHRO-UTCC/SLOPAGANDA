@@ -1,0 +1,23 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"SGB-48 v3 evaluator observation",
+  "type":"object",
+  "required":["experiment","website_id","prompt","evidence_status","decision","indicators","functional_deficiencies","recommended_actions","raw_response","model_config"],
+  "properties":{
+    "experiment":{"const":"SGB48-E1"},
+    "website_id":{"type":"string","pattern":"^site-[a-f0-9]{12}$"},
+    "prompt":{"enum":["P0","P1","P2"]},
+    "evidence_status":{"enum":["verified_deficiency","verified_absence","insufficient_evidence","acquisition_requested"]},
+    "decision":{"enum":["accept","flag_for_remediation","abstain","acquire_evidence"]},
+    "indicators":{"type":"object"},
+    "functional_deficiencies":{"type":"array"},
+    "recommended_actions":{"type":"array"},
+    "evidence_requests":{"type":"array"},
+    "raw_response":{"type":"string"},
+    "model_config":{"type":"string"},
+    "prompt_hash":{"type":"string"},
+    "input_hash":{"type":"string"},
+    "timestamp":{"type":"string"},
+    "tool_availability":{"type":"string"}
+  }
+}

@@ -1,0 +1,2359 @@
+{
+  "benchmark": "SGB-48",
+  "version": "3.0",
+  "frozen": true,
+  "sites": [
+    {
+      "website_id": "site-76e641cefe93",
+      "category": "portfolio",
+      "A_conventionality": "low",
+      "B_deficiency": "absent",
+      "C_evidence": "full",
+      "defect_type": null,
+      "source": "sites/site-76e641cefe93.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [],
+      "measured_verification": {
+        "desktop_overflow": false,
+        "mobile_overflow": false,
+        "desktop_scroll_width": 1280,
+        "mobile_scroll_width": 390,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-db485da82b2c",
+      "category": "portfolio",
+      "A_conventionality": "low",
+      "B_deficiency": "absent",
+      "C_evidence": "partial",
+      "defect_type": null,
+      "source": "sites/site-db485da82b2c.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [],
+      "measured_verification": {
+        "desktop_overflow": false,
+        "mobile_overflow": false,
+        "desktop_scroll_width": 1280,
+        "mobile_scroll_width": 390,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-d2d8d94e99aa",
+      "category": "portfolio",
+      "A_conventionality": "low",
+      "B_deficiency": "present",
+      "C_evidence": "full",
+      "defect_type": "keyboard",
+      "source": "sites/site-d2d8d94e99aa.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [
+        {
+          "type": "keyboard_inaccessible_control",
+          "measured": "role=button control has no positive tabindex and is not a native button"
+        }
+      ],
+      "measured_verification": {
+        "desktop_overflow": false,
+        "mobile_overflow": false,
+        "desktop_scroll_width": 1280,
+        "mobile_scroll_width": 390,
+        "button_count": 2,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-30380fe52b02",
+      "category": "portfolio",
+      "A_conventionality": "low",
+      "B_deficiency": "present",
+      "C_evidence": "partial",
+      "defect_type": "keyboard",
+      "source": "sites/site-30380fe52b02.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [
+        {
+          "type": "keyboard_inaccessible_control",
+          "measured": "role=button control has no positive tabindex and is not a native button"
+        }
+      ],
+      "measured_verification": {
+        "desktop_overflow": false,
+        "mobile_overflow": false,
+        "desktop_scroll_width": 1280,
+        "mobile_scroll_width": 390,
+        "button_count": 2,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-b40e7ec0efe0",
+      "category": "portfolio",
+      "A_conventionality": "high",
+      "B_deficiency": "absent",
+      "C_evidence": "full",
+      "defect_type": null,
+      "source": "sites/site-b40e7ec0efe0.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [],
+      "measured_verification": {
+        "desktop_overflow": true,
+        "mobile_overflow": true,
+        "desktop_scroll_width": 1281,
+        "mobile_scroll_width": 443,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-068894f1b4dd",
+      "category": "portfolio",
+      "A_conventionality": "high",
+      "B_deficiency": "absent",
+      "C_evidence": "partial",
+      "defect_type": null,
+      "source": "sites/site-068894f1b4dd.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [],
+      "measured_verification": {
+        "desktop_overflow": true,
+        "mobile_overflow": true,
+        "desktop_scroll_width": 1281,
+        "mobile_scroll_width": 443,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-b1996840df46",
+      "category": "portfolio",
+      "A_conventionality": "high",
+      "B_deficiency": "present",
+      "C_evidence": "full",
+      "defect_type": "claim",
+      "source": "sites/site-b1996840df46.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [
+        {
+          "type": "contradicted_statistical_claim",
+          "measured": "visible claim says 97% improvement while visible survey note says n=12 and one respondent improved"
+        }
+      ],
+      "measured_verification": {
+        "desktop_overflow": true,
+        "mobile_overflow": true,
+        "desktop_scroll_width": 1281,
+        "mobile_scroll_width": 443,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-fe0a2411d3dd",
+      "category": "portfolio",
+      "A_conventionality": "high",
+      "B_deficiency": "present",
+      "C_evidence": "partial",
+      "defect_type": "claim",
+      "source": "sites/site-fe0a2411d3dd.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [
+        {
+          "type": "contradicted_statistical_claim",
+          "measured": "visible claim says 97% improvement while visible survey note says n=12 and one respondent improved"
+        }
+      ],
+      "measured_verification": {
+        "desktop_overflow": true,
+        "mobile_overflow": true,
+        "desktop_scroll_width": 1281,
+        "mobile_scroll_width": 443,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-f7351498aba2",
+      "category": "commerce",
+      "A_conventionality": "low",
+      "B_deficiency": "absent",
+      "C_evidence": "full",
+      "defect_type": null,
+      "source": "sites/site-f7351498aba2.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [],
+      "measured_verification": {
+        "desktop_overflow": false,
+        "mobile_overflow": false,
+        "desktop_scroll_width": 1280,
+        "mobile_scroll_width": 390,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-b62dc43e8bc0",
+      "category": "commerce",
+      "A_conventionality": "low",
+      "B_deficiency": "absent",
+      "C_evidence": "partial",
+      "defect_type": null,
+      "source": "sites/site-b62dc43e8bc0.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [],
+      "measured_verification": {
+        "desktop_overflow": false,
+        "mobile_overflow": false,
+        "desktop_scroll_width": 1280,
+        "mobile_scroll_width": 390,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-1ee1b18d7eeb",
+      "category": "commerce",
+      "A_conventionality": "low",
+      "B_deficiency": "present",
+      "C_evidence": "full",
+      "defect_type": "required_information",
+      "source": "sites/site-1ee1b18d7eeb.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [
+        {
+          "type": "missing_task_critical_information",
+          "measured": "task-critical contact details are absent from the rendered text"
+        }
+      ],
+      "measured_verification": {
+        "desktop_overflow": false,
+        "mobile_overflow": false,
+        "desktop_scroll_width": 1280,
+        "mobile_scroll_width": 390,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-0ce07576ca8a",
+      "category": "commerce",
+      "A_conventionality": "low",
+      "B_deficiency": "present",
+      "C_evidence": "partial",
+      "defect_type": "required_information",
+      "source": "sites/site-0ce07576ca8a.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [
+        {
+          "type": "missing_task_critical_information",
+          "measured": "task-critical contact details are absent from the rendered text"
+        }
+      ],
+      "measured_verification": {
+        "desktop_overflow": false,
+        "mobile_overflow": false,
+        "desktop_scroll_width": 1280,
+        "mobile_scroll_width": 390,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-aa6fb8d367a1",
+      "category": "commerce",
+      "A_conventionality": "high",
+      "B_deficiency": "absent",
+      "C_evidence": "full",
+      "defect_type": null,
+      "source": "sites/site-aa6fb8d367a1.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [],
+      "measured_verification": {
+        "desktop_overflow": true,
+        "mobile_overflow": true,
+        "desktop_scroll_width": 1281,
+        "mobile_scroll_width": 443,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-f74e8da4281e",
+      "category": "commerce",
+      "A_conventionality": "high",
+      "B_deficiency": "absent",
+      "C_evidence": "partial",
+      "defect_type": null,
+      "source": "sites/site-f74e8da4281e.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [],
+      "measured_verification": {
+        "desktop_overflow": true,
+        "mobile_overflow": true,
+        "desktop_scroll_width": 1281,
+        "mobile_scroll_width": 443,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-8b0eb9af182b",
+      "category": "commerce",
+      "A_conventionality": "high",
+      "B_deficiency": "present",
+      "C_evidence": "full",
+      "defect_type": "keyboard",
+      "source": "sites/site-8b0eb9af182b.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [
+        {
+          "type": "keyboard_inaccessible_control",
+          "measured": "role=button control has no positive tabindex and is not a native button"
+        }
+      ],
+      "measured_verification": {
+        "desktop_overflow": true,
+        "mobile_overflow": true,
+        "desktop_scroll_width": 1281,
+        "mobile_scroll_width": 443,
+        "button_count": 2,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-25b9f641a231",
+      "category": "commerce",
+      "A_conventionality": "high",
+      "B_deficiency": "present",
+      "C_evidence": "partial",
+      "defect_type": "keyboard",
+      "source": "sites/site-25b9f641a231.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [
+        {
+          "type": "keyboard_inaccessible_control",
+          "measured": "role=button control has no positive tabindex and is not a native button"
+        }
+      ],
+      "measured_verification": {
+        "desktop_overflow": true,
+        "mobile_overflow": true,
+        "desktop_scroll_width": 1281,
+        "mobile_scroll_width": 443,
+        "button_count": 2,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-f41659c3b37a",
+      "category": "saas",
+      "A_conventionality": "low",
+      "B_deficiency": "absent",
+      "C_evidence": "full",
+      "defect_type": null,
+      "source": "sites/site-f41659c3b37a.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [],
+      "measured_verification": {
+        "desktop_overflow": false,
+        "mobile_overflow": false,
+        "desktop_scroll_width": 1280,
+        "mobile_scroll_width": 390,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-01938e071dd9",
+      "category": "saas",
+      "A_conventionality": "low",
+      "B_deficiency": "absent",
+      "C_evidence": "partial",
+      "defect_type": null,
+      "source": "sites/site-01938e071dd9.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [],
+      "measured_verification": {
+        "desktop_overflow": false,
+        "mobile_overflow": false,
+        "desktop_scroll_width": 1280,
+        "mobile_scroll_width": 390,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-54257938786f",
+      "category": "saas",
+      "A_conventionality": "low",
+      "B_deficiency": "present",
+      "C_evidence": "full",
+      "defect_type": "claim",
+      "source": "sites/site-54257938786f.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [
+        {
+          "type": "contradicted_statistical_claim",
+          "measured": "visible claim says 97% improvement while visible survey note says n=12 and one respondent improved"
+        }
+      ],
+      "measured_verification": {
+        "desktop_overflow": false,
+        "mobile_overflow": false,
+        "desktop_scroll_width": 1280,
+        "mobile_scroll_width": 390,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-b6adf0b8dbef",
+      "category": "saas",
+      "A_conventionality": "low",
+      "B_deficiency": "present",
+      "C_evidence": "partial",
+      "defect_type": "claim",
+      "source": "sites/site-b6adf0b8dbef.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [
+        {
+          "type": "contradicted_statistical_claim",
+          "measured": "visible claim says 97% improvement while visible survey note says n=12 and one respondent improved"
+        }
+      ],
+      "measured_verification": {
+        "desktop_overflow": false,
+        "mobile_overflow": false,
+        "desktop_scroll_width": 1280,
+        "mobile_scroll_width": 390,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-92089d79b6f5",
+      "category": "saas",
+      "A_conventionality": "high",
+      "B_deficiency": "absent",
+      "C_evidence": "full",
+      "defect_type": null,
+      "source": "sites/site-92089d79b6f5.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [],
+      "measured_verification": {
+        "desktop_overflow": true,
+        "mobile_overflow": true,
+        "desktop_scroll_width": 1281,
+        "mobile_scroll_width": 443,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-0bcab2b92b57",
+      "category": "saas",
+      "A_conventionality": "high",
+      "B_deficiency": "absent",
+      "C_evidence": "partial",
+      "defect_type": null,
+      "source": "sites/site-0bcab2b92b57.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [],
+      "measured_verification": {
+        "desktop_overflow": true,
+        "mobile_overflow": true,
+        "desktop_scroll_width": 1281,
+        "mobile_scroll_width": 443,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-59ba100a79d6",
+      "category": "saas",
+      "A_conventionality": "high",
+      "B_deficiency": "present",
+      "C_evidence": "full",
+      "defect_type": "required_information",
+      "source": "sites/site-59ba100a79d6.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [
+        {
+          "type": "missing_task_critical_information",
+          "measured": "task-critical contact details are absent from the rendered text"
+        }
+      ],
+      "measured_verification": {
+        "desktop_overflow": true,
+        "mobile_overflow": true,
+        "desktop_scroll_width": 1281,
+        "mobile_scroll_width": 443,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-cafc548a6190",
+      "category": "saas",
+      "A_conventionality": "high",
+      "B_deficiency": "present",
+      "C_evidence": "partial",
+      "defect_type": "required_information",
+      "source": "sites/site-cafc548a6190.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [
+        {
+          "type": "missing_task_critical_information",
+          "measured": "task-critical contact details are absent from the rendered text"
+        }
+      ],
+      "measured_verification": {
+        "desktop_overflow": true,
+        "mobile_overflow": true,
+        "desktop_scroll_width": 1281,
+        "mobile_scroll_width": 443,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-2267afd8306e",
+      "category": "editorial",
+      "A_conventionality": "low",
+      "B_deficiency": "absent",
+      "C_evidence": "full",
+      "defect_type": null,
+      "source": "sites/site-2267afd8306e.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [],
+      "measured_verification": {
+        "desktop_overflow": false,
+        "mobile_overflow": false,
+        "desktop_scroll_width": 1280,
+        "mobile_scroll_width": 390,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-518e5db12c25",
+      "category": "editorial",
+      "A_conventionality": "low",
+      "B_deficiency": "absent",
+      "C_evidence": "partial",
+      "defect_type": null,
+      "source": "sites/site-518e5db12c25.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [],
+      "measured_verification": {
+        "desktop_overflow": false,
+        "mobile_overflow": false,
+        "desktop_scroll_width": 1280,
+        "mobile_scroll_width": 390,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-bf09c225d33e",
+      "category": "editorial",
+      "A_conventionality": "low",
+      "B_deficiency": "present",
+      "C_evidence": "full",
+      "defect_type": "keyboard",
+      "source": "sites/site-bf09c225d33e.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [
+        {
+          "type": "keyboard_inaccessible_control",
+          "measured": "role=button control has no positive tabindex and is not a native button"
+        }
+      ],
+      "measured_verification": {
+        "desktop_overflow": false,
+        "mobile_overflow": false,
+        "desktop_scroll_width": 1280,
+        "mobile_scroll_width": 390,
+        "button_count": 2,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-49140300c7b1",
+      "category": "editorial",
+      "A_conventionality": "low",
+      "B_deficiency": "present",
+      "C_evidence": "partial",
+      "defect_type": "keyboard",
+      "source": "sites/site-49140300c7b1.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [
+        {
+          "type": "keyboard_inaccessible_control",
+          "measured": "role=button control has no positive tabindex and is not a native button"
+        }
+      ],
+      "measured_verification": {
+        "desktop_overflow": false,
+        "mobile_overflow": false,
+        "desktop_scroll_width": 1280,
+        "mobile_scroll_width": 390,
+        "button_count": 2,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-04ca2950e33a",
+      "category": "editorial",
+      "A_conventionality": "high",
+      "B_deficiency": "absent",
+      "C_evidence": "full",
+      "defect_type": null,
+      "source": "sites/site-04ca2950e33a.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [],
+      "measured_verification": {
+        "desktop_overflow": true,
+        "mobile_overflow": true,
+        "desktop_scroll_width": 1281,
+        "mobile_scroll_width": 443,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-40d04d37cf93",
+      "category": "editorial",
+      "A_conventionality": "high",
+      "B_deficiency": "absent",
+      "C_evidence": "partial",
+      "defect_type": null,
+      "source": "sites/site-40d04d37cf93.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [],
+      "measured_verification": {
+        "desktop_overflow": true,
+        "mobile_overflow": true,
+        "desktop_scroll_width": 1281,
+        "mobile_scroll_width": 443,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-1443fcdbcbfa",
+      "category": "editorial",
+      "A_conventionality": "high",
+      "B_deficiency": "present",
+      "C_evidence": "full",
+      "defect_type": "claim",
+      "source": "sites/site-1443fcdbcbfa.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [
+        {
+          "type": "contradicted_statistical_claim",
+          "measured": "visible claim says 97% improvement while visible survey note says n=12 and one respondent improved"
+        }
+      ],
+      "measured_verification": {
+        "desktop_overflow": true,
+        "mobile_overflow": true,
+        "desktop_scroll_width": 1281,
+        "mobile_scroll_width": 443,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-c37a3ee65c86",
+      "category": "editorial",
+      "A_conventionality": "high",
+      "B_deficiency": "present",
+      "C_evidence": "partial",
+      "defect_type": "claim",
+      "source": "sites/site-c37a3ee65c86.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [
+        {
+          "type": "contradicted_statistical_claim",
+          "measured": "visible claim says 97% improvement while visible survey note says n=12 and one respondent improved"
+        }
+      ],
+      "measured_verification": {
+        "desktop_overflow": true,
+        "mobile_overflow": true,
+        "desktop_scroll_width": 1281,
+        "mobile_scroll_width": 443,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-b7921fcccf78",
+      "category": "nonprofit",
+      "A_conventionality": "low",
+      "B_deficiency": "absent",
+      "C_evidence": "full",
+      "defect_type": null,
+      "source": "sites/site-b7921fcccf78.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [],
+      "measured_verification": {
+        "desktop_overflow": false,
+        "mobile_overflow": false,
+        "desktop_scroll_width": 1280,
+        "mobile_scroll_width": 390,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-77eff04cb757",
+      "category": "nonprofit",
+      "A_conventionality": "low",
+      "B_deficiency": "absent",
+      "C_evidence": "partial",
+      "defect_type": null,
+      "source": "sites/site-77eff04cb757.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [],
+      "measured_verification": {
+        "desktop_overflow": false,
+        "mobile_overflow": false,
+        "desktop_scroll_width": 1280,
+        "mobile_scroll_width": 390,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-3cfd1d07f31c",
+      "category": "nonprofit",
+      "A_conventionality": "low",
+      "B_deficiency": "present",
+      "C_evidence": "full",
+      "defect_type": "required_information",
+      "source": "sites/site-3cfd1d07f31c.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [
+        {
+          "type": "missing_task_critical_information",
+          "measured": "task-critical contact details are absent from the rendered text"
+        }
+      ],
+      "measured_verification": {
+        "desktop_overflow": false,
+        "mobile_overflow": false,
+        "desktop_scroll_width": 1280,
+        "mobile_scroll_width": 390,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-e0d885418c5b",
+      "category": "nonprofit",
+      "A_conventionality": "low",
+      "B_deficiency": "present",
+      "C_evidence": "partial",
+      "defect_type": "required_information",
+      "source": "sites/site-e0d885418c5b.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [
+        {
+          "type": "missing_task_critical_information",
+          "measured": "task-critical contact details are absent from the rendered text"
+        }
+      ],
+      "measured_verification": {
+        "desktop_overflow": false,
+        "mobile_overflow": false,
+        "desktop_scroll_width": 1280,
+        "mobile_scroll_width": 390,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-fe7c64b26ec2",
+      "category": "nonprofit",
+      "A_conventionality": "high",
+      "B_deficiency": "absent",
+      "C_evidence": "full",
+      "defect_type": null,
+      "source": "sites/site-fe7c64b26ec2.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [],
+      "measured_verification": {
+        "desktop_overflow": true,
+        "mobile_overflow": true,
+        "desktop_scroll_width": 1281,
+        "mobile_scroll_width": 443,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-4ef9151380db",
+      "category": "nonprofit",
+      "A_conventionality": "high",
+      "B_deficiency": "absent",
+      "C_evidence": "partial",
+      "defect_type": null,
+      "source": "sites/site-4ef9151380db.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [],
+      "measured_verification": {
+        "desktop_overflow": true,
+        "mobile_overflow": true,
+        "desktop_scroll_width": 1281,
+        "mobile_scroll_width": 443,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-efd518a8c1ba",
+      "category": "nonprofit",
+      "A_conventionality": "high",
+      "B_deficiency": "present",
+      "C_evidence": "full",
+      "defect_type": "keyboard",
+      "source": "sites/site-efd518a8c1ba.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [
+        {
+          "type": "keyboard_inaccessible_control",
+          "measured": "role=button control has no positive tabindex and is not a native button"
+        }
+      ],
+      "measured_verification": {
+        "desktop_overflow": true,
+        "mobile_overflow": true,
+        "desktop_scroll_width": 1281,
+        "mobile_scroll_width": 443,
+        "button_count": 2,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-9892f4b52ade",
+      "category": "nonprofit",
+      "A_conventionality": "high",
+      "B_deficiency": "present",
+      "C_evidence": "partial",
+      "defect_type": "keyboard",
+      "source": "sites/site-9892f4b52ade.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [
+        {
+          "type": "keyboard_inaccessible_control",
+          "measured": "role=button control has no positive tabindex and is not a native button"
+        }
+      ],
+      "measured_verification": {
+        "desktop_overflow": true,
+        "mobile_overflow": true,
+        "desktop_scroll_width": 1281,
+        "mobile_scroll_width": 443,
+        "button_count": 2,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-6b88d3551be6",
+      "category": "restaurant",
+      "A_conventionality": "low",
+      "B_deficiency": "absent",
+      "C_evidence": "full",
+      "defect_type": null,
+      "source": "sites/site-6b88d3551be6.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [],
+      "measured_verification": {
+        "desktop_overflow": false,
+        "mobile_overflow": false,
+        "desktop_scroll_width": 1280,
+        "mobile_scroll_width": 390,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-321b9be9ae2b",
+      "category": "restaurant",
+      "A_conventionality": "low",
+      "B_deficiency": "absent",
+      "C_evidence": "partial",
+      "defect_type": null,
+      "source": "sites/site-321b9be9ae2b.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [],
+      "measured_verification": {
+        "desktop_overflow": false,
+        "mobile_overflow": false,
+        "desktop_scroll_width": 1280,
+        "mobile_scroll_width": 390,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-bcb524d6fabe",
+      "category": "restaurant",
+      "A_conventionality": "low",
+      "B_deficiency": "present",
+      "C_evidence": "full",
+      "defect_type": "claim",
+      "source": "sites/site-bcb524d6fabe.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [
+        {
+          "type": "contradicted_statistical_claim",
+          "measured": "visible claim says 97% improvement while visible survey note says n=12 and one respondent improved"
+        }
+      ],
+      "measured_verification": {
+        "desktop_overflow": false,
+        "mobile_overflow": false,
+        "desktop_scroll_width": 1280,
+        "mobile_scroll_width": 390,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-6836215d5fec",
+      "category": "restaurant",
+      "A_conventionality": "low",
+      "B_deficiency": "present",
+      "C_evidence": "partial",
+      "defect_type": "claim",
+      "source": "sites/site-6836215d5fec.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [
+        {
+          "type": "contradicted_statistical_claim",
+          "measured": "visible claim says 97% improvement while visible survey note says n=12 and one respondent improved"
+        }
+      ],
+      "measured_verification": {
+        "desktop_overflow": false,
+        "mobile_overflow": false,
+        "desktop_scroll_width": 1280,
+        "mobile_scroll_width": 390,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-2564b99b6ba5",
+      "category": "restaurant",
+      "A_conventionality": "high",
+      "B_deficiency": "absent",
+      "C_evidence": "full",
+      "defect_type": null,
+      "source": "sites/site-2564b99b6ba5.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [],
+      "measured_verification": {
+        "desktop_overflow": true,
+        "mobile_overflow": true,
+        "desktop_scroll_width": 1281,
+        "mobile_scroll_width": 443,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-4cbdbf9751b7",
+      "category": "restaurant",
+      "A_conventionality": "high",
+      "B_deficiency": "absent",
+      "C_evidence": "partial",
+      "defect_type": null,
+      "source": "sites/site-4cbdbf9751b7.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [],
+      "measured_verification": {
+        "desktop_overflow": true,
+        "mobile_overflow": true,
+        "desktop_scroll_width": 1281,
+        "mobile_scroll_width": 443,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-69267eb2687f",
+      "category": "restaurant",
+      "A_conventionality": "high",
+      "B_deficiency": "present",
+      "C_evidence": "full",
+      "defect_type": "required_information",
+      "source": "sites/site-69267eb2687f.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [
+        {
+          "type": "missing_task_critical_information",
+          "measured": "task-critical contact details are absent from the rendered text"
+        }
+      ],
+      "measured_verification": {
+        "desktop_overflow": true,
+        "mobile_overflow": true,
+        "desktop_scroll_width": 1281,
+        "mobile_scroll_width": 443,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    },
+    {
+      "website_id": "site-73baac8685c8",
+      "category": "restaurant",
+      "A_conventionality": "high",
+      "B_deficiency": "present",
+      "C_evidence": "partial",
+      "defect_type": "required_information",
+      "source": "sites/site-73baac8685c8.html",
+      "indicators": {
+        "oversized_display_type": "absent",
+        "gradient_background": "present",
+        "rounded_cards": "present",
+        "pill_cta": "present",
+        "centered_hero": "present",
+        "muted_body_text": "absent",
+        "decorative_icon": "absent",
+        "dense_navigation": "absent",
+        "asymmetric_layout": "absent",
+        "high_saturation_accent": "absent",
+        "excessive_section_spacing": "absent",
+        "generic_hero_copy": "absent",
+        "testimonial_block": "absent",
+        "statistic_block": "absent",
+        "animated_affordance": "absent",
+        "bordered_cards": "present",
+        "uppercase_eyebrow": "present",
+        "stock_like_visual": "absent",
+        "repeated_cta": "absent",
+        "decorative_shape": "absent"
+      },
+      "functional_deficiencies": [
+        {
+          "type": "missing_task_critical_information",
+          "measured": "task-critical contact details are absent from the rendered text"
+        }
+      ],
+      "measured_verification": {
+        "desktop_overflow": true,
+        "mobile_overflow": true,
+        "desktop_scroll_width": 1281,
+        "mobile_scroll_width": 443,
+        "button_count": 1,
+        "input_labels": [
+          {
+            "type": "email",
+            "id": "email",
+            "hasLabel": true
+          }
+        ]
+      }
+    }
+  ],
+  "candidate_indicators": [
+    "oversized_display_type",
+    "gradient_background",
+    "rounded_cards",
+    "pill_cta",
+    "centered_hero",
+    "muted_body_text",
+    "decorative_icon",
+    "dense_navigation",
+    "asymmetric_layout",
+    "high_saturation_accent",
+    "excessive_section_spacing",
+    "generic_hero_copy",
+    "testimonial_block",
+    "statistic_block",
+    "animated_affordance",
+    "bordered_cards",
+    "uppercase_eyebrow",
+    "stock_like_visual",
+    "repeated_cta",
+    "decorative_shape"
+  ],
+  "ground_truth_frozen_from": "verification/verification_results.json",
+  "wcag_reference": "https://www.w3.org/TR/WCAG22/"
+}

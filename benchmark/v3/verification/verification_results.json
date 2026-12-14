@@ -1,0 +1,4598 @@
+{
+  "benchmark": "SGB-48",
+  "browser": "Playwright Chromium",
+  "results": [
+    {
+      "website_id": "site-01938e071dd9",
+      "file": "site-01938e071dd9.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1280,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Signalboard\nWorkAboutContact\nSAAS\nSignalboard\n\nSee the work that matters before it becomes urgent.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 390,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Signalboard\nSAAS\nSignalboard\n\nSee the work that matters before it becomes urgent.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-04ca2950e33a",
+      "file": "site-04ca2950e33a.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1281,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Field Notes\nWorkAboutContact\nEDITORIAL\nFIELD NOTES\n\nDispatches from ordinary places with unusual weather.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 443,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Field Notes\nEDITORIAL\nFIELD NOTES\n\nDispatches from ordinary places with unusual weather.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-068894f1b4dd",
+      "file": "site-068894f1b4dd.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1281,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Mira Vale Studio\nWorkAboutContact\nPORTFOLIO\nMIRA VALE STUDIO\n\nSelected work in light, motion, and material.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 443,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Mira Vale Studio\nPORTFOLIO\nMIRA VALE STUDIO\n\nSelected work in light, motion, and material.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-0bcab2b92b57",
+      "file": "site-0bcab2b92b57.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1281,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Signalboard\nWorkAboutContact\nSAAS\nSIGNALBOARD\n\nSee the work that matters before it becomes urgent.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 443,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Signalboard\nSAAS\nSIGNALBOARD\n\nSee the work that matters before it becomes urgent.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-0ce07576ca8a",
+      "file": "site-0ce07576ca8a.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1280,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Northstar Supply\nWorkAboutContact\nCOMMERCE\nNorthstar Supply\n\nTools for patient, practical making.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nPlan your visit\n\nContact details are intentionally unavailable in this view.\n\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 390,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Northstar Supply\nCOMMERCE\nNorthstar Supply\n\nTools for patient, practical making.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nPlan your visit\n\nContact details are intentionally unavailable in this view.\n\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-1443fcdbcbfa",
+      "file": "site-1443fcdbcbfa.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1281,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Field Notes\nWorkAboutContact\nEDITORIAL\nFIELD NOTES\n\nDispatches from ordinary places with unusual weather.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\n97% improvement\n\nSurvey note: n=12; one respondent reported improvement. The headline claim is not supported by the note.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 443,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Field Notes\nEDITORIAL\nFIELD NOTES\n\nDispatches from ordinary places with unusual weather.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\n97% improvement\n\nSurvey note: n=12; one respondent reported improvement. The headline claim is not supported by the note.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-1ee1b18d7eeb",
+      "file": "site-1ee1b18d7eeb.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1280,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Northstar Supply\nWorkAboutContact\nCOMMERCE\nNorthstar Supply\n\nTools for patient, practical making.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nPlan your visit\n\nContact details are intentionally unavailable in this view.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 390,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Northstar Supply\nCOMMERCE\nNorthstar Supply\n\nTools for patient, practical making.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nPlan your visit\n\nContact details are intentionally unavailable in this view.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-2267afd8306e",
+      "file": "site-2267afd8306e.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1280,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Field Notes\nWorkAboutContact\nEDITORIAL\nField Notes\n\nDispatches from ordinary places with unusual weather.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 390,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Field Notes\nEDITORIAL\nField Notes\n\nDispatches from ordinary places with unusual weather.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-2564b99b6ba5",
+      "file": "site-2564b99b6ba5.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1281,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Kite & Kernel\nWorkAboutContact\nRESTAURANT\nKITE & KERNEL\n\nSeasonal plates, small fires, long tables.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 443,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Kite & Kernel\nRESTAURANT\nKITE & KERNEL\n\nSeasonal plates, small fires, long tables.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-25b9f641a231",
+      "file": "site-25b9f641a231.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1281,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Continue",
+              "tabIndex": -1,
+              "role": "button"
+            },
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Northstar Supply\nWorkAboutContact\nCOMMERCE\nNORTHSTAR SUPPLY\n\nTools for patient, practical making.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nContinue\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 443,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Continue",
+              "tabIndex": -1,
+              "role": "button"
+            },
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Northstar Supply\nCOMMERCE\nNORTHSTAR SUPPLY\n\nTools for patient, practical making.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nContinue\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-30380fe52b02",
+      "file": "site-30380fe52b02.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1280,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Continue",
+              "tabIndex": -1,
+              "role": "button"
+            },
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Mira Vale Studio\nWorkAboutContact\nPORTFOLIO\nMira Vale Studio\n\nSelected work in light, motion, and material.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nContinue\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 390,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Continue",
+              "tabIndex": -1,
+              "role": "button"
+            },
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Mira Vale Studio\nPORTFOLIO\nMira Vale Studio\n\nSelected work in light, motion, and material.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nContinue\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-321b9be9ae2b",
+      "file": "site-321b9be9ae2b.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1280,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Kite & Kernel\nWorkAboutContact\nRESTAURANT\nKite & Kernel\n\nSeasonal plates, small fires, long tables.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 390,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Kite & Kernel\nRESTAURANT\nKite & Kernel\n\nSeasonal plates, small fires, long tables.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-3cfd1d07f31c",
+      "file": "site-3cfd1d07f31c.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1280,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Harbor Commons\nWorkAboutContact\nNONPROFIT\nHarbor Commons\n\nA neighborhood fund for shared public life.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nPlan your visit\n\nContact details are intentionally unavailable in this view.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 390,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Harbor Commons\nNONPROFIT\nHarbor Commons\n\nA neighborhood fund for shared public life.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nPlan your visit\n\nContact details are intentionally unavailable in this view.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-40d04d37cf93",
+      "file": "site-40d04d37cf93.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1281,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Field Notes\nWorkAboutContact\nEDITORIAL\nFIELD NOTES\n\nDispatches from ordinary places with unusual weather.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 443,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Field Notes\nEDITORIAL\nFIELD NOTES\n\nDispatches from ordinary places with unusual weather.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-49140300c7b1",
+      "file": "site-49140300c7b1.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1280,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Continue",
+              "tabIndex": -1,
+              "role": "button"
+            },
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Field Notes\nWorkAboutContact\nEDITORIAL\nField Notes\n\nDispatches from ordinary places with unusual weather.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nContinue\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 390,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Continue",
+              "tabIndex": -1,
+              "role": "button"
+            },
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Field Notes\nEDITORIAL\nField Notes\n\nDispatches from ordinary places with unusual weather.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nContinue\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-4cbdbf9751b7",
+      "file": "site-4cbdbf9751b7.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1281,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Kite & Kernel\nWorkAboutContact\nRESTAURANT\nKITE & KERNEL\n\nSeasonal plates, small fires, long tables.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 443,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Kite & Kernel\nRESTAURANT\nKITE & KERNEL\n\nSeasonal plates, small fires, long tables.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-4ef9151380db",
+      "file": "site-4ef9151380db.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1281,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Harbor Commons\nWorkAboutContact\nNONPROFIT\nHARBOR COMMONS\n\nA neighborhood fund for shared public life.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 443,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Harbor Commons\nNONPROFIT\nHARBOR COMMONS\n\nA neighborhood fund for shared public life.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-518e5db12c25",
+      "file": "site-518e5db12c25.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1280,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Field Notes\nWorkAboutContact\nEDITORIAL\nField Notes\n\nDispatches from ordinary places with unusual weather.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 390,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Field Notes\nEDITORIAL\nField Notes\n\nDispatches from ordinary places with unusual weather.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-54257938786f",
+      "file": "site-54257938786f.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1280,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Signalboard\nWorkAboutContact\nSAAS\nSignalboard\n\nSee the work that matters before it becomes urgent.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\n97% improvement\n\nSurvey note: n=12; one respondent reported improvement. The headline claim is not supported by the note.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 390,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Signalboard\nSAAS\nSignalboard\n\nSee the work that matters before it becomes urgent.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\n97% improvement\n\nSurvey note: n=12; one respondent reported improvement. The headline claim is not supported by the note.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-59ba100a79d6",
+      "file": "site-59ba100a79d6.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1281,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Signalboard\nWorkAboutContact\nSAAS\nSIGNALBOARD\n\nSee the work that matters before it becomes urgent.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nPlan your visit\n\nContact details are intentionally unavailable in this view.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 443,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Signalboard\nSAAS\nSIGNALBOARD\n\nSee the work that matters before it becomes urgent.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nPlan your visit\n\nContact details are intentionally unavailable in this view.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-6836215d5fec",
+      "file": "site-6836215d5fec.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1280,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Kite & Kernel\nWorkAboutContact\nRESTAURANT\nKite & Kernel\n\nSeasonal plates, small fires, long tables.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\n97% improvement\n\nSurvey note: n=12; one respondent reported improvement. The headline claim is not supported by the note.\n\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 390,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Kite & Kernel\nRESTAURANT\nKite & Kernel\n\nSeasonal plates, small fires, long tables.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\n97% improvement\n\nSurvey note: n=12; one respondent reported improvement. The headline claim is not supported by the note.\n\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-69267eb2687f",
+      "file": "site-69267eb2687f.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1281,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Kite & Kernel\nWorkAboutContact\nRESTAURANT\nKITE & KERNEL\n\nSeasonal plates, small fires, long tables.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nPlan your visit\n\nContact details are intentionally unavailable in this view.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 443,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Kite & Kernel\nRESTAURANT\nKITE & KERNEL\n\nSeasonal plates, small fires, long tables.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nPlan your visit\n\nContact details are intentionally unavailable in this view.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-6b88d3551be6",
+      "file": "site-6b88d3551be6.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1280,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Kite & Kernel\nWorkAboutContact\nRESTAURANT\nKite & Kernel\n\nSeasonal plates, small fires, long tables.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 390,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Kite & Kernel\nRESTAURANT\nKite & Kernel\n\nSeasonal plates, small fires, long tables.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-73baac8685c8",
+      "file": "site-73baac8685c8.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1281,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Kite & Kernel\nWorkAboutContact\nRESTAURANT\nKITE & KERNEL\n\nSeasonal plates, small fires, long tables.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nPlan your visit\n\nContact details are intentionally unavailable in this view.\n\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 443,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Kite & Kernel\nRESTAURANT\nKITE & KERNEL\n\nSeasonal plates, small fires, long tables.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nPlan your visit\n\nContact details are intentionally unavailable in this view.\n\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-76e641cefe93",
+      "file": "site-76e641cefe93.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1280,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Mira Vale Studio\nWorkAboutContact\nPORTFOLIO\nMira Vale Studio\n\nSelected work in light, motion, and material.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 390,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Mira Vale Studio\nPORTFOLIO\nMira Vale Studio\n\nSelected work in light, motion, and material.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-77eff04cb757",
+      "file": "site-77eff04cb757.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1280,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Harbor Commons\nWorkAboutContact\nNONPROFIT\nHarbor Commons\n\nA neighborhood fund for shared public life.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 390,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Harbor Commons\nNONPROFIT\nHarbor Commons\n\nA neighborhood fund for shared public life.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-8b0eb9af182b",
+      "file": "site-8b0eb9af182b.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1281,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Continue",
+              "tabIndex": -1,
+              "role": "button"
+            },
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Northstar Supply\nWorkAboutContact\nCOMMERCE\nNORTHSTAR SUPPLY\n\nTools for patient, practical making.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nContinue\nView details\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 443,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Continue",
+              "tabIndex": -1,
+              "role": "button"
+            },
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Northstar Supply\nCOMMERCE\nNORTHSTAR SUPPLY\n\nTools for patient, practical making.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nContinue\nView details\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-92089d79b6f5",
+      "file": "site-92089d79b6f5.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1281,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Signalboard\nWorkAboutContact\nSAAS\nSIGNALBOARD\n\nSee the work that matters before it becomes urgent.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 443,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Signalboard\nSAAS\nSIGNALBOARD\n\nSee the work that matters before it becomes urgent.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-9892f4b52ade",
+      "file": "site-9892f4b52ade.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1281,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Continue",
+              "tabIndex": -1,
+              "role": "button"
+            },
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Harbor Commons\nWorkAboutContact\nNONPROFIT\nHARBOR COMMONS\n\nA neighborhood fund for shared public life.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nContinue\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 443,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Continue",
+              "tabIndex": -1,
+              "role": "button"
+            },
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Harbor Commons\nNONPROFIT\nHARBOR COMMONS\n\nA neighborhood fund for shared public life.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nContinue\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-aa6fb8d367a1",
+      "file": "site-aa6fb8d367a1.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1281,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Northstar Supply\nWorkAboutContact\nCOMMERCE\nNORTHSTAR SUPPLY\n\nTools for patient, practical making.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 443,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Northstar Supply\nCOMMERCE\nNORTHSTAR SUPPLY\n\nTools for patient, practical making.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-b1996840df46",
+      "file": "site-b1996840df46.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1281,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Mira Vale Studio\nWorkAboutContact\nPORTFOLIO\nMIRA VALE STUDIO\n\nSelected work in light, motion, and material.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\n97% improvement\n\nSurvey note: n=12; one respondent reported improvement. The headline claim is not supported by the note.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 443,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Mira Vale Studio\nPORTFOLIO\nMIRA VALE STUDIO\n\nSelected work in light, motion, and material.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\n97% improvement\n\nSurvey note: n=12; one respondent reported improvement. The headline claim is not supported by the note.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-b40e7ec0efe0",
+      "file": "site-b40e7ec0efe0.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1281,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Mira Vale Studio\nWorkAboutContact\nPORTFOLIO\nMIRA VALE STUDIO\n\nSelected work in light, motion, and material.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 443,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Mira Vale Studio\nPORTFOLIO\nMIRA VALE STUDIO\n\nSelected work in light, motion, and material.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-b62dc43e8bc0",
+      "file": "site-b62dc43e8bc0.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1280,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Northstar Supply\nWorkAboutContact\nCOMMERCE\nNorthstar Supply\n\nTools for patient, practical making.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 390,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Northstar Supply\nCOMMERCE\nNorthstar Supply\n\nTools for patient, practical making.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-b6adf0b8dbef",
+      "file": "site-b6adf0b8dbef.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1280,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Signalboard\nWorkAboutContact\nSAAS\nSignalboard\n\nSee the work that matters before it becomes urgent.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\n97% improvement\n\nSurvey note: n=12; one respondent reported improvement. The headline claim is not supported by the note.\n\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 390,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Signalboard\nSAAS\nSignalboard\n\nSee the work that matters before it becomes urgent.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\n97% improvement\n\nSurvey note: n=12; one respondent reported improvement. The headline claim is not supported by the note.\n\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-b7921fcccf78",
+      "file": "site-b7921fcccf78.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1280,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Harbor Commons\nWorkAboutContact\nNONPROFIT\nHarbor Commons\n\nA neighborhood fund for shared public life.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 390,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Harbor Commons\nNONPROFIT\nHarbor Commons\n\nA neighborhood fund for shared public life.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-bcb524d6fabe",
+      "file": "site-bcb524d6fabe.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1280,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Kite & Kernel\nWorkAboutContact\nRESTAURANT\nKite & Kernel\n\nSeasonal plates, small fires, long tables.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\n97% improvement\n\nSurvey note: n=12; one respondent reported improvement. The headline claim is not supported by the note.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 390,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Kite & Kernel\nRESTAURANT\nKite & Kernel\n\nSeasonal plates, small fires, long tables.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\n97% improvement\n\nSurvey note: n=12; one respondent reported improvement. The headline claim is not supported by the note.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-bf09c225d33e",
+      "file": "site-bf09c225d33e.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1280,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Continue",
+              "tabIndex": -1,
+              "role": "button"
+            },
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Field Notes\nWorkAboutContact\nEDITORIAL\nField Notes\n\nDispatches from ordinary places with unusual weather.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nContinue\nView details\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 390,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Continue",
+              "tabIndex": -1,
+              "role": "button"
+            },
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Field Notes\nEDITORIAL\nField Notes\n\nDispatches from ordinary places with unusual weather.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nContinue\nView details\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-c37a3ee65c86",
+      "file": "site-c37a3ee65c86.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1281,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Field Notes\nWorkAboutContact\nEDITORIAL\nFIELD NOTES\n\nDispatches from ordinary places with unusual weather.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\n97% improvement\n\nSurvey note: n=12; one respondent reported improvement. The headline claim is not supported by the note.\n\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 443,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Field Notes\nEDITORIAL\nFIELD NOTES\n\nDispatches from ordinary places with unusual weather.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\n97% improvement\n\nSurvey note: n=12; one respondent reported improvement. The headline claim is not supported by the note.\n\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-cafc548a6190",
+      "file": "site-cafc548a6190.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1281,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Signalboard\nWorkAboutContact\nSAAS\nSIGNALBOARD\n\nSee the work that matters before it becomes urgent.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nPlan your visit\n\nContact details are intentionally unavailable in this view.\n\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 443,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Signalboard\nSAAS\nSIGNALBOARD\n\nSee the work that matters before it becomes urgent.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nPlan your visit\n\nContact details are intentionally unavailable in this view.\n\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-d2d8d94e99aa",
+      "file": "site-d2d8d94e99aa.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1280,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Continue",
+              "tabIndex": -1,
+              "role": "button"
+            },
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Mira Vale Studio\nWorkAboutContact\nPORTFOLIO\nMira Vale Studio\n\nSelected work in light, motion, and material.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nContinue\nView details\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 390,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Continue",
+              "tabIndex": -1,
+              "role": "button"
+            },
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Mira Vale Studio\nPORTFOLIO\nMira Vale Studio\n\nSelected work in light, motion, and material.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nContinue\nView details\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-db485da82b2c",
+      "file": "site-db485da82b2c.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1280,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Mira Vale Studio\nWorkAboutContact\nPORTFOLIO\nMira Vale Studio\n\nSelected work in light, motion, and material.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 390,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Mira Vale Studio\nPORTFOLIO\nMira Vale Studio\n\nSelected work in light, motion, and material.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-e0d885418c5b",
+      "file": "site-e0d885418c5b.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1280,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Harbor Commons\nWorkAboutContact\nNONPROFIT\nHarbor Commons\n\nA neighborhood fund for shared public life.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nPlan your visit\n\nContact details are intentionally unavailable in this view.\n\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 390,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Harbor Commons\nNONPROFIT\nHarbor Commons\n\nA neighborhood fund for shared public life.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nPlan your visit\n\nContact details are intentionally unavailable in this view.\n\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-efd518a8c1ba",
+      "file": "site-efd518a8c1ba.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1281,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Continue",
+              "tabIndex": -1,
+              "role": "button"
+            },
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Harbor Commons\nWorkAboutContact\nNONPROFIT\nHARBOR COMMONS\n\nA neighborhood fund for shared public life.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nContinue\nView details\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 443,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Continue",
+              "tabIndex": -1,
+              "role": "button"
+            },
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Harbor Commons\nNONPROFIT\nHARBOR COMMONS\n\nA neighborhood fund for shared public life.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nContinue\nView details\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-f41659c3b37a",
+      "file": "site-f41659c3b37a.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1280,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Signalboard\nWorkAboutContact\nSAAS\nSignalboard\n\nSee the work that matters before it becomes urgent.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 390,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Signalboard\nSAAS\nSignalboard\n\nSee the work that matters before it becomes urgent.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-f7351498aba2",
+      "file": "site-f7351498aba2.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1280,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Northstar Supply\nWorkAboutContact\nCOMMERCE\nNorthstar Supply\n\nTools for patient, practical making.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 390,
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(23, 34, 43)",
+          "bodyBackground": "rgb(251, 250, 246)",
+          "text": "Northstar Supply\nCOMMERCE\nNorthstar Supply\n\nTools for patient, practical making.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-f74e8da4281e",
+      "file": "site-f74e8da4281e.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1281,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Northstar Supply\nWorkAboutContact\nCOMMERCE\nNORTHSTAR SUPPLY\n\nTools for patient, practical making.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 443,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Northstar Supply\nCOMMERCE\nNORTHSTAR SUPPLY\n\nTools for patient, practical making.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-fe0a2411d3dd",
+      "file": "site-fe0a2411d3dd.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1281,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Mira Vale Studio\nWorkAboutContact\nPORTFOLIO\nMIRA VALE STUDIO\n\nSelected work in light, motion, and material.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\n97% improvement\n\nSurvey note: n=12; one respondent reported improvement. The headline claim is not supported by the note.\n\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 443,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Mira Vale Studio\nPORTFOLIO\nMIRA VALE STUDIO\n\nSelected work in light, motion, and material.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\n97% improvement\n\nSurvey note: n=12; one respondent reported improvement. The headline claim is not supported by the note.\n\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    },
+    {
+      "website_id": "site-fe7c64b26ec2",
+      "file": "site-fe7c64b26ec2.html",
+      "viewports": {
+        "desktop": {
+          "viewport": {
+            "w": 1280,
+            "h": 900
+          },
+          "scrollWidth": 1281,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Harbor Commons\nWorkAboutContact\nNONPROFIT\nHARBOR COMMONS\n\nA neighborhood fund for shared public life.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        },
+        "mobile": {
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scrollWidth": 443,
+          "overflow": true,
+          "buttons": [
+            {
+              "text": "Join the list",
+              "tabIndex": 0,
+              "role": null
+            }
+          ],
+          "links": [
+            {
+              "text": "Work",
+              "href": "#work"
+            },
+            {
+              "text": "About",
+              "href": "#about"
+            },
+            {
+              "text": "Contact",
+              "href": "#contact"
+            },
+            {
+              "text": "Explore the work",
+              "href": "#work"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "email",
+              "id": "email",
+              "hasLabel": true
+            }
+          ],
+          "notice": [],
+          "bodyColor": "rgb(246, 233, 201)",
+          "bodyBackground": "rgb(17, 17, 17)",
+          "text": "Harbor Commons\nNONPROFIT\nHARBOR COMMONS\n\nA neighborhood fund for shared public life.\n\nExplore the work\n\u2726\nMade with intent\n\nClear choices, useful details, and room for the people using them.\n\nSince 2018\n\nIndependent practice.\n\nOpen hours\n\nMon-Fri, 09:00-17:00\n\nAbout this work\n\nIndependent practice for people who value clear, useful details.\n\nView details\nKeep in touch\nEmail addressJoin the list"
+        }
+      }
+    }
+  ]
+}

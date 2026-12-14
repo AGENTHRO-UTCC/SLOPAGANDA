@@ -1,0 +1,3 @@
+# SGB-48 evaluator instructions
+
+Evaluate only the supplied opaque HTML pages and this indicator list. Do not inspect the generator, controlled ground-truth ledger, prior results, or another worker's output. For each page, record all 20 indicators as present, absent, or uncertain with observable evidence and contextual appropriateness. Record each functional deficiency separately. Keep evidence status separate from action selection. Under partial evidence, choose `accept`, `flag_for_remediation`, `abstain`, or `acquire_evidence`; an acquisition request must state the requested check and assigned cost. The experimental costs are hypothetical instructions, not money.

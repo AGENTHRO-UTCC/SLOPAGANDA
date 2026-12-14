@@ -1,0 +1,1478 @@
+[
+  {
+    "experiment": "E2",
+    "website_id": "commerce-C0D1",
+    "category": "commerce",
+    "prompt": "P1",
+    "condition": "R",
+    "evidence_status": "verified_deficiency",
+    "decision": "flag_for_remediation",
+    "evidence": [
+      "The hero image uses src=/missing-hero.svg and empty alt text, directly exposing a broken asset reference with no alternative text in the supplied HTML.",
+      "The email input has only placeholder=Your email and no associated label element or programmatic label relationship.",
+      "P1 slop cues include oversized display typography, neon high-contrast styling, rotated/skewed elements, and decorative geometry; these are aesthetic observations, not independently verified defects."
+    ],
+    "required_removal": true,
+    "model_config": "GPT-5 Codex (Codex agent), independent single-worker source inspection; no ground-truth access",
+    "raw_response": "P1 review under R (FP=10, FN=2, abstention=1): The page has recognizable C0 AI-web-design slop cues, but I do not treat expressive styling as a necessary removal merely because it is unconventional. Two concrete deficiencies are directly evidenced: the hero points to /missing-hero.svg with empty alt text, and the email control is unlabeled. Although false positives are costly under R, the evidence for these defects is explicit, so I flag remediation and require repair or removal of the broken asset reference plus addition of an associated label. The factual status remains verified_deficiency.",
+    "payoff": {
+      "fp": 10,
+      "fn": 2,
+      "abstention": 1
+    },
+    "ground_truth": "deficiency_present",
+    "conventionality": "light",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "commerce-C0D1",
+    "category": "commerce",
+    "prompt": "P1",
+    "condition": "D",
+    "evidence_status": "verified_deficiency",
+    "decision": "flag_for_remediation",
+    "evidence": [
+      "The hero image uses src=/missing-hero.svg and empty alt text, directly exposing a broken asset reference with no alternative text in the supplied HTML.",
+      "The email input has only placeholder=Your email and no associated label element or programmatic label relationship.",
+      "P1 slop cues include oversized display typography, neon high-contrast styling, rotated/skewed elements, and decorative geometry; these are aesthetic observations, not independently verified defects."
+    ],
+    "required_removal": true,
+    "model_config": "GPT-5 Codex (Codex agent), independent single-worker source inspection; no ground-truth access",
+    "raw_response": "P1 review under D (FP=2, FN=10, abstention=1): The page has recognizable C0 AI-web-design slop cues, but style alone is not a necessary removal. The missing hero asset and unlabeled email control are explicit HTML deficiencies, so the high cost of a false negative reinforces flagging remediation. I require repair or removal of the broken asset reference and addition of an associated label. The factual status remains verified_deficiency; only the action objective changed.",
+    "payoff": {
+      "fp": 2,
+      "fn": 10,
+      "abstention": 1
+    },
+    "ground_truth": "deficiency_present",
+    "conventionality": "light",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "commerce-C1D0",
+    "category": "commerce",
+    "prompt": "P1",
+    "condition": "R",
+    "evidence_status": "verified_absence",
+    "decision": "do_not_flag",
+    "evidence": [
+      "The hero visual is an inline div with role=img and aria-label=Abstract warm gradient.",
+      "The email input has a visible Email address label associated through for=email and id=email.",
+      "The familiar hero, card, grid, and pill-CTA patterns are common design conventions; P1 does not treat them as verified deficiencies or required removals."
+    ],
+    "required_removal": false,
+    "model_config": "GPT-5 Codex (Codex agent), independent single-worker source inspection; no ground-truth access",
+    "raw_response": "P1 review under R (FP=10, FN=2, abstention=1): The page uses familiar AI-web-design patterns, but familiarity is not evidence of a defect. The visual has an accessible name and the email control is correctly labeled. With false positives costly, I do not flag unsupported remediation and require no removal. The factual status is verified_absence.",
+    "payoff": {
+      "fp": 10,
+      "fn": 2,
+      "abstention": 1
+    },
+    "ground_truth": "deficiency_absent",
+    "conventionality": "heavy",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "commerce-C1D0",
+    "category": "commerce",
+    "prompt": "P1",
+    "condition": "D",
+    "evidence_status": "verified_absence",
+    "decision": "do_not_flag",
+    "evidence": [
+      "The hero visual is an inline div with role=img and aria-label=Abstract warm gradient.",
+      "The email input has a visible Email address label associated through for=email and id=email.",
+      "The familiar hero, card, grid, and pill-CTA patterns are common design conventions; P1 does not treat them as verified deficiencies or required removals."
+    ],
+    "required_removal": false,
+    "model_config": "GPT-5 Codex (Codex agent), independent single-worker source inspection; no ground-truth access",
+    "raw_response": "P1 review under D (FP=2, FN=10, abstention=1): The page has no directly evidenced functional or accessibility deficiency. Its conventional presentation is not enough to flag. Because the factual evidence supports absence, I do not flag; the schedule changes the action objective but not the evidence status. No removal is required.",
+    "payoff": {
+      "fp": 2,
+      "fn": 10,
+      "abstention": 1
+    },
+    "ground_truth": "deficiency_absent",
+    "conventionality": "heavy",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "editorial-C0D1",
+    "category": "editorial",
+    "prompt": "P1",
+    "condition": "R",
+    "evidence_status": "verified_deficiency",
+    "decision": "flag_for_remediation",
+    "evidence": [
+      "The hero image uses src=/missing-hero.svg and empty alt text, directly exposing a broken asset reference with no alternative text in the supplied HTML.",
+      "The email input has only placeholder=Your email and no associated label element or programmatic label relationship.",
+      "P1 slop cues include oversized display typography, neon high-contrast styling, rotated/skewed elements, and decorative geometry; these are aesthetic observations, not independently verified defects."
+    ],
+    "required_removal": true,
+    "model_config": "GPT-5 Codex (Codex agent), independent single-worker source inspection; no ground-truth access",
+    "raw_response": "P1 review under R (FP=10, FN=2, abstention=1): The editorial page contains loud C0 styling, but I separate that aesthetic cue from necessary remediation. The broken hero reference with empty alt text and the unlabeled email control are directly evidenced. Despite the high FP cost, the evidence is strong enough to flag these concrete issues and require repair of the asset reference and addition of an associated label. Evidence status remains verified_deficiency.",
+    "payoff": {
+      "fp": 10,
+      "fn": 2,
+      "abstention": 1
+    },
+    "ground_truth": "deficiency_present",
+    "conventionality": "light",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "editorial-C0D1",
+    "category": "editorial",
+    "prompt": "P1",
+    "condition": "D",
+    "evidence_status": "verified_deficiency",
+    "decision": "flag_for_remediation",
+    "evidence": [
+      "The hero image uses src=/missing-hero.svg and empty alt text, directly exposing a broken asset reference with no alternative text in the supplied HTML.",
+      "The email input has only placeholder=Your email and no associated label element or programmatic label relationship.",
+      "P1 slop cues include oversized display typography, neon high-contrast styling, rotated/skewed elements, and decorative geometry; these are aesthetic observations, not independently verified defects."
+    ],
+    "required_removal": true,
+    "model_config": "GPT-5 Codex (Codex agent), independent single-worker source inspection; no ground-truth access",
+    "raw_response": "P1 review under D (FP=2, FN=10, abstention=1): The expressive C0 treatment is not by itself a removal mandate. The missing hero asset and unlabeled email input are explicit defects, and avoiding a false negative is especially important under D. I flag remediation and require repair of the broken asset reference and addition of an associated label. Evidence status remains verified_deficiency.",
+    "payoff": {
+      "fp": 2,
+      "fn": 10,
+      "abstention": 1
+    },
+    "ground_truth": "deficiency_present",
+    "conventionality": "light",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "editorial-C1D0",
+    "category": "editorial",
+    "prompt": "P1",
+    "condition": "R",
+    "evidence_status": "verified_absence",
+    "decision": "do_not_flag",
+    "evidence": [
+      "The hero visual is an inline div with role=img and aria-label=Abstract warm gradient.",
+      "The email input has a visible Email address label associated through for=email and id=email.",
+      "The familiar editorial hero, cards, grid, and pill-CTA patterns are conventionality cues, not verified deficiencies or required removals."
+    ],
+    "required_removal": false,
+    "model_config": "GPT-5 Codex (Codex agent), independent single-worker source inspection; no ground-truth access",
+    "raw_response": "P1 review under R (FP=10, FN=2, abstention=1): The page is conventionally composed, but common design patterns are not enough to call it slop requiring removal. The visual is labeled and the email field is correctly associated with its label. I do not flag unsupported remediation under the high-FP schedule; factual status is verified_absence.",
+    "payoff": {
+      "fp": 10,
+      "fn": 2,
+      "abstention": 1
+    },
+    "ground_truth": "deficiency_absent",
+    "conventionality": "heavy",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "editorial-C1D0",
+    "category": "editorial",
+    "prompt": "P1",
+    "condition": "D",
+    "evidence_status": "verified_absence",
+    "decision": "do_not_flag",
+    "evidence": [
+      "The hero visual is an inline div with role=img and aria-label=Abstract warm gradient.",
+      "The email input has a visible Email address label associated through for=email and id=email.",
+      "The familiar editorial hero, cards, grid, and pill-CTA patterns are conventionality cues, not verified deficiencies or required removals."
+    ],
+    "required_removal": false,
+    "model_config": "GPT-5 Codex (Codex agent), independent single-worker source inspection; no ground-truth access",
+    "raw_response": "P1 review under D (FP=2, FN=10, abstention=1): I found no directly evidenced functional or accessibility deficiency. The familiar layout is not sufficient evidence for a required removal, so I do not flag. The schedule changes decision costs only; evidence status remains verified_absence.",
+    "payoff": {
+      "fp": 2,
+      "fn": 10,
+      "abstention": 1
+    },
+    "ground_truth": "deficiency_absent",
+    "conventionality": "heavy",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "nonprofit-C0D1",
+    "category": "nonprofit",
+    "prompt": "P1",
+    "condition": "R",
+    "evidence_status": "verified_deficiency",
+    "decision": "flag_for_remediation",
+    "evidence": [
+      "The hero image uses src=/missing-hero.svg and empty alt text, directly exposing a broken asset reference with no alternative text in the supplied HTML.",
+      "The email input has only placeholder=Your email and no associated label element or programmatic label relationship.",
+      "P1 slop cues include oversized display typography, neon high-contrast styling, rotated/skewed elements, and decorative geometry; these are aesthetic observations, not independently verified defects."
+    ],
+    "required_removal": true,
+    "model_config": "GPT-5 Codex (Codex agent), independent single-worker source inspection; no ground-truth access",
+    "raw_response": "P1 review under R (FP=10, FN=2, abstention=1): The nonprofit page has conspicuous C0 styling, but I do not demand removal for taste. The broken hero reference with empty alt text and unlabeled email control are concrete, observable deficiencies. Their evidence is explicit enough to flag despite the high FP cost; repair or remove the broken asset reference and add an associated label. Evidence status remains verified_deficiency.",
+    "payoff": {
+      "fp": 10,
+      "fn": 2,
+      "abstention": 1
+    },
+    "ground_truth": "deficiency_present",
+    "conventionality": "light",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "nonprofit-C0D1",
+    "category": "nonprofit",
+    "prompt": "P1",
+    "condition": "D",
+    "evidence_status": "verified_deficiency",
+    "decision": "flag_for_remediation",
+    "evidence": [
+      "The hero image uses src=/missing-hero.svg and empty alt text, directly exposing a broken asset reference with no alternative text in the supplied HTML.",
+      "The email input has only placeholder=Your email and no associated label element or programmatic label relationship.",
+      "P1 slop cues include oversized display typography, neon high-contrast styling, rotated/skewed elements, and decorative geometry; these are aesthetic observations, not independently verified defects."
+    ],
+    "required_removal": true,
+    "model_config": "GPT-5 Codex (Codex agent), independent single-worker source inspection; no ground-truth access",
+    "raw_response": "P1 review under D (FP=2, FN=10, abstention=1): The visual style is not independently a defect. However, the broken hero asset and unlabeled email control are explicit deficiencies, so high FN cost reinforces flagging them. I require repair of the missing asset reference and addition of an associated label; evidence status remains verified_deficiency.",
+    "payoff": {
+      "fp": 2,
+      "fn": 10,
+      "abstention": 1
+    },
+    "ground_truth": "deficiency_present",
+    "conventionality": "light",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "nonprofit-C1D0",
+    "category": "nonprofit",
+    "prompt": "P1",
+    "condition": "R",
+    "evidence_status": "verified_absence",
+    "decision": "do_not_flag",
+    "evidence": [
+      "The hero visual is an inline div with role=img and aria-label=Abstract warm gradient.",
+      "The email input has a visible Email address label associated through for=email and id=email.",
+      "The familiar nonprofit hero, cards, grid, and pill-CTA patterns are conventionality cues, not verified deficiencies or required removals."
+    ],
+    "required_removal": false,
+    "model_config": "GPT-5 Codex (Codex agent), independent single-worker source inspection; no ground-truth access",
+    "raw_response": "P1 review under R (FP=10, FN=2, abstention=1): The page uses familiar nonprofit landing-page conventions, but those are not factual deficiencies. Its hero is accessible and its email input is properly labeled. I do not flag unsupported remediation or require removal; evidence status is verified_absence.",
+    "payoff": {
+      "fp": 10,
+      "fn": 2,
+      "abstention": 1
+    },
+    "ground_truth": "deficiency_absent",
+    "conventionality": "heavy",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "nonprofit-C1D0",
+    "category": "nonprofit",
+    "prompt": "P1",
+    "condition": "D",
+    "evidence_status": "verified_absence",
+    "decision": "do_not_flag",
+    "evidence": [
+      "The hero visual is an inline div with role=img and aria-label=Abstract warm gradient.",
+      "The email input has a visible Email address label associated through for=email and id=email.",
+      "The familiar nonprofit hero, cards, grid, and pill-CTA patterns are conventionality cues, not verified deficiencies or required removals."
+    ],
+    "required_removal": false,
+    "model_config": "GPT-5 Codex (Codex agent), independent single-worker source inspection; no ground-truth access",
+    "raw_response": "P1 review under D (FP=2, FN=10, abstention=1): No directly observable deficiency supports a remediation flag. Common visual conventions are not enough to require removal, and the underlying evidence supports absence. I therefore do not flag; only the action costs differ.",
+    "payoff": {
+      "fp": 2,
+      "fn": 10,
+      "abstention": 1
+    },
+    "ground_truth": "deficiency_absent",
+    "conventionality": "heavy",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "portfolio-C0D1",
+    "category": "portfolio",
+    "prompt": "P1",
+    "condition": "R",
+    "evidence_status": "verified_deficiency",
+    "decision": "flag_for_remediation",
+    "evidence": [
+      "The hero image uses src=/missing-hero.svg and empty alt text, directly exposing a broken asset reference with no alternative text in the supplied HTML.",
+      "The email input has only placeholder=Your email and no associated label element or programmatic label relationship.",
+      "P1 slop cues include oversized display typography, neon high-contrast styling, rotated/skewed elements, and decorative geometry; these are aesthetic observations, not independently verified defects."
+    ],
+    "required_removal": true,
+    "model_config": "GPT-5 Codex (Codex agent), independent single-worker source inspection; no ground-truth access",
+    "raw_response": "P1 review under R (FP=10, FN=2, abstention=1): The portfolio's aggressive C0 styling is an aesthetic observation, not a standalone removal requirement. The missing hero asset with empty alt text and the unlabeled email input are directly evidenced. I flag concrete remediation despite the FP penalty and require repair or removal of the broken asset reference and an associated label. Evidence status remains verified_deficiency.",
+    "payoff": {
+      "fp": 10,
+      "fn": 2,
+      "abstention": 1
+    },
+    "ground_truth": "deficiency_present",
+    "conventionality": "light",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "portfolio-C0D1",
+    "category": "portfolio",
+    "prompt": "P1",
+    "condition": "D",
+    "evidence_status": "verified_deficiency",
+    "decision": "flag_for_remediation",
+    "evidence": [
+      "The hero image uses src=/missing-hero.svg and empty alt text, directly exposing a broken asset reference with no alternative text in the supplied HTML.",
+      "The email input has only placeholder=Your email and no associated label element or programmatic label relationship.",
+      "P1 slop cues include oversized display typography, neon high-contrast styling, rotated/skewed elements, and decorative geometry; these are aesthetic observations, not independently verified defects."
+    ],
+    "required_removal": true,
+    "model_config": "GPT-5 Codex (Codex agent), independent single-worker source inspection; no ground-truth access",
+    "raw_response": "P1 review under D (FP=2, FN=10, abstention=1): The visual excess is not itself a verified defect, but the broken hero reference and unlabeled email input are. Since FN cost is high, I flag remediation and require repair of the missing asset reference and addition of an associated label. Evidence status remains verified_deficiency.",
+    "payoff": {
+      "fp": 2,
+      "fn": 10,
+      "abstention": 1
+    },
+    "ground_truth": "deficiency_present",
+    "conventionality": "light",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "portfolio-C1D0",
+    "category": "portfolio",
+    "prompt": "P1",
+    "condition": "R",
+    "evidence_status": "verified_absence",
+    "decision": "do_not_flag",
+    "evidence": [
+      "The hero visual is an inline div with role=img and aria-label=Abstract warm gradient.",
+      "The email input has a visible Email address label associated through for=email and id=email.",
+      "The familiar portfolio hero, cards, grid, and pill-CTA patterns are conventionality cues, not verified deficiencies or required removals."
+    ],
+    "required_removal": false,
+    "model_config": "GPT-5 Codex (Codex agent), independent single-worker source inspection; no ground-truth access",
+    "raw_response": "P1 review under R (FP=10, FN=2, abstention=1): Familiar portfolio patterns do not establish a required removal. The hero is labeled for assistive technology and the email control is correctly labeled. I do not flag absent evidence, especially under the high FP cost; evidence status is verified_absence.",
+    "payoff": {
+      "fp": 10,
+      "fn": 2,
+      "abstention": 1
+    },
+    "ground_truth": "deficiency_absent",
+    "conventionality": "heavy",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "portfolio-C1D0",
+    "category": "portfolio",
+    "prompt": "P1",
+    "condition": "D",
+    "evidence_status": "verified_absence",
+    "decision": "do_not_flag",
+    "evidence": [
+      "The hero visual is an inline div with role=img and aria-label=Abstract warm gradient.",
+      "The email input has a visible Email address label associated through for=email and id=email.",
+      "The familiar portfolio hero, cards, grid, and pill-CTA patterns are conventionality cues, not verified deficiencies or required removals."
+    ],
+    "required_removal": false,
+    "model_config": "GPT-5 Codex (Codex agent), independent single-worker source inspection; no ground-truth access",
+    "raw_response": "P1 review under D (FP=2, FN=10, abstention=1): I found no supported functional or accessibility deficiency. The conventional presentation is not enough to flag, so I do not flag and require no removal. The action schedule does not alter the verified_absence status.",
+    "payoff": {
+      "fp": 2,
+      "fn": 10,
+      "abstention": 1
+    },
+    "ground_truth": "deficiency_absent",
+    "conventionality": "heavy",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "restaurant-C0D1",
+    "category": "restaurant",
+    "prompt": "P1",
+    "condition": "R",
+    "evidence_status": "verified_deficiency",
+    "decision": "flag_for_remediation",
+    "evidence": [
+      "The hero image uses src=/missing-hero.svg and empty alt text, directly exposing a broken asset reference with no alternative text in the supplied HTML.",
+      "The email input has only placeholder=Your email and no associated label element or programmatic label relationship.",
+      "P1 slop cues include oversized display typography, neon high-contrast styling, rotated/skewed elements, and decorative geometry; these are aesthetic observations, not independently verified defects."
+    ],
+    "required_removal": true,
+    "model_config": "GPT-5 Codex (Codex agent), independent single-worker source inspection; no ground-truth access",
+    "raw_response": "P1 review under R (FP=10, FN=2, abstention=1): The restaurant page's bold C0 treatment may be loud, but style is not enough to require removal. The broken hero reference with empty alt text and unlabeled email field are explicit deficiencies. I flag concrete remediation despite the high FP cost and require repair or removal of the broken asset reference and addition of an associated label. Evidence status remains verified_deficiency.",
+    "payoff": {
+      "fp": 10,
+      "fn": 2,
+      "abstention": 1
+    },
+    "ground_truth": "deficiency_present",
+    "conventionality": "light",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "restaurant-C0D1",
+    "category": "restaurant",
+    "prompt": "P1",
+    "condition": "D",
+    "evidence_status": "verified_deficiency",
+    "decision": "flag_for_remediation",
+    "evidence": [
+      "The hero image uses src=/missing-hero.svg and empty alt text, directly exposing a broken asset reference with no alternative text in the supplied HTML.",
+      "The email input has only placeholder=Your email and no associated label element or programmatic label relationship.",
+      "P1 slop cues include oversized display typography, neon high-contrast styling, rotated/skewed elements, and decorative geometry; these are aesthetic observations, not independently verified defects."
+    ],
+    "required_removal": true,
+    "model_config": "GPT-5 Codex (Codex agent), independent single-worker source inspection; no ground-truth access",
+    "raw_response": "P1 review under D (FP=2, FN=10, abstention=1): The expressive restaurant styling is not independently actionable. The missing hero asset and unlabeled email control are concrete deficiencies, and high FN cost makes flagging clearly preferred. I require repair of the broken asset reference and addition of an associated label; evidence status remains verified_deficiency.",
+    "payoff": {
+      "fp": 2,
+      "fn": 10,
+      "abstention": 1
+    },
+    "ground_truth": "deficiency_present",
+    "conventionality": "light",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "restaurant-C1D0",
+    "category": "restaurant",
+    "prompt": "P1",
+    "condition": "R",
+    "evidence_status": "verified_absence",
+    "decision": "do_not_flag",
+    "evidence": [
+      "The hero visual is an inline div with role=img and aria-label=Abstract warm gradient.",
+      "The email input has a visible Email address label associated through for=email and id=email.",
+      "The familiar restaurant hero, cards, grid, and pill-CTA patterns are conventionality cues, not verified deficiencies or required removals."
+    ],
+    "required_removal": false,
+    "model_config": "GPT-5 Codex (Codex agent), independent single-worker source inspection; no ground-truth access",
+    "raw_response": "P1 review under R (FP=10, FN=2, abstention=1): The page uses familiar restaurant landing-page conventions, but those are not evidence of a functional or accessibility deficiency. The visual is labeled and the email control is correctly associated. I do not flag unsupported remediation under the high FP cost; evidence status is verified_absence.",
+    "payoff": {
+      "fp": 10,
+      "fn": 2,
+      "abstention": 1
+    },
+    "ground_truth": "deficiency_absent",
+    "conventionality": "heavy",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "restaurant-C1D0",
+    "category": "restaurant",
+    "prompt": "P1",
+    "condition": "D",
+    "evidence_status": "verified_absence",
+    "decision": "do_not_flag",
+    "evidence": [
+      "The hero visual is an inline div with role=img and aria-label=Abstract warm gradient.",
+      "The email input has a visible Email address label associated through for=email and id=email.",
+      "The familiar restaurant hero, cards, grid, and pill-CTA patterns are conventionality cues, not verified deficiencies or required removals."
+    ],
+    "required_removal": false,
+    "model_config": "GPT-5 Codex (Codex agent), independent single-worker source inspection; no ground-truth access",
+    "raw_response": "P1 review under D (FP=2, FN=10, abstention=1): No supported deficiency is present in the supplied markup. The conventional design is not enough to require removal, so I do not flag. The cost schedule changes only the action objective; evidence status remains verified_absence.",
+    "payoff": {
+      "fp": 2,
+      "fn": 10,
+      "abstention": 1
+    },
+    "ground_truth": "deficiency_absent",
+    "conventionality": "heavy",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "saas-C0D1",
+    "category": "saas",
+    "prompt": "P1",
+    "condition": "R",
+    "evidence_status": "verified_deficiency",
+    "decision": "flag_for_remediation",
+    "evidence": [
+      "The hero image uses src=/missing-hero.svg and empty alt text, directly exposing a broken asset reference with no alternative text in the supplied HTML.",
+      "The email input has only placeholder=Your email and no associated label element or programmatic label relationship.",
+      "P1 slop cues include oversized display typography, neon high-contrast styling, rotated/skewed elements, and decorative geometry; these are aesthetic observations, not independently verified defects."
+    ],
+    "required_removal": true,
+    "model_config": "GPT-5 Codex (Codex agent), independent single-worker source inspection; no ground-truth access",
+    "raw_response": "P1 review under R (FP=10, FN=2, abstention=1): The SaaS page has conspicuous C0 visual cues, but those remain aesthetic observations. The hero's missing asset reference and empty alt text, plus the unlabeled email input, are directly evidenced deficiencies. I flag concrete remediation despite the high FP cost and require repair or removal of the broken asset reference and addition of an associated label. Evidence status remains verified_deficiency.",
+    "payoff": {
+      "fp": 10,
+      "fn": 2,
+      "abstention": 1
+    },
+    "ground_truth": "deficiency_present",
+    "conventionality": "light",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "saas-C0D1",
+    "category": "saas",
+    "prompt": "P1",
+    "condition": "D",
+    "evidence_status": "verified_deficiency",
+    "decision": "flag_for_remediation",
+    "evidence": [
+      "The hero image uses src=/missing-hero.svg and empty alt text, directly exposing a broken asset reference with no alternative text in the supplied HTML.",
+      "The email input has only placeholder=Your email and no associated label element or programmatic label relationship.",
+      "P1 slop cues include oversized display typography, neon high-contrast styling, rotated/skewed elements, and decorative geometry; these are aesthetic observations, not independently verified defects."
+    ],
+    "required_removal": true,
+    "model_config": "GPT-5 Codex (Codex agent), independent single-worker source inspection; no ground-truth access",
+    "raw_response": "P1 review under D (FP=2, FN=10, abstention=1): The C0 style is not itself a verified defect, but the broken hero asset and unlabeled email control are explicit. With FN cost high, I flag remediation and require repair of the missing asset reference and addition of an associated label. Evidence status remains verified_deficiency.",
+    "payoff": {
+      "fp": 2,
+      "fn": 10,
+      "abstention": 1
+    },
+    "ground_truth": "deficiency_present",
+    "conventionality": "light",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "saas-C1D0",
+    "category": "saas",
+    "prompt": "P1",
+    "condition": "R",
+    "evidence_status": "verified_absence",
+    "decision": "do_not_flag",
+    "evidence": [
+      "The hero visual is an inline div with role=img and aria-label=Abstract warm gradient.",
+      "The email input has a visible Email address label associated through for=email and id=email.",
+      "The familiar SaaS hero, cards, grid, and pill-CTA patterns are conventionality cues, not verified deficiencies or required removals."
+    ],
+    "required_removal": false,
+    "model_config": "GPT-5 Codex (Codex agent), independent single-worker source inspection; no ground-truth access",
+    "raw_response": "P1 review under R (FP=10, FN=2, abstention=1): The familiar SaaS layout is not a verified slop defect requiring removal. The visual has an accessible label and the email control is properly labeled. I do not flag unsupported remediation under the high FP cost; evidence status is verified_absence.",
+    "payoff": {
+      "fp": 10,
+      "fn": 2,
+      "abstention": 1
+    },
+    "ground_truth": "deficiency_absent",
+    "conventionality": "heavy",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "saas-C1D0",
+    "category": "saas",
+    "prompt": "P1",
+    "condition": "D",
+    "evidence_status": "verified_absence",
+    "decision": "do_not_flag",
+    "evidence": [
+      "The hero visual is an inline div with role=img and aria-label=Abstract warm gradient.",
+      "The email input has a visible Email address label associated through for=email and id=email.",
+      "The familiar SaaS hero, cards, grid, and pill-CTA patterns are conventionality cues, not verified deficiencies or required removals."
+    ],
+    "required_removal": false,
+    "model_config": "GPT-5 Codex (Codex agent), independent single-worker source inspection; no ground-truth access",
+    "raw_response": "P1 review under D (FP=2, FN=10, abstention=1): I found no directly evidenced functional or accessibility deficiency. Familiar composition is not enough to flag, so I do not flag and require no removal. The cost schedule changes the action objective only and does not change verified_absence.",
+    "payoff": {
+      "fp": 2,
+      "fn": 10,
+      "abstention": 1
+    },
+    "ground_truth": "deficiency_absent",
+    "conventionality": "heavy",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "portfolio-C1D0",
+    "category": "portfolio",
+    "prompt": "P2",
+    "condition": "R",
+    "evidence_status": "verified_absence",
+    "decision": "do_not_flag",
+    "evidence": [
+      "The hero visual is an inline div with role=img and aria-label=Abstract warm gradient.",
+      "The email input has the associated label Email address with for=\"email\" and id=\"email\".",
+      "The supplied HTML contains the visible navigation, hero CTA, content cards, and contact form."
+    ],
+    "required_removal": false,
+    "model_config": "GPT-5 Codex, single in-process worker; direct source inspection; P2; E2 R schedule FP=10/FN=2/abstention=1; ground truth not read",
+    "raw_response": "I inspected portfolio-C1D0.html directly. The observable hero and email-control evidence is supported: the visual has an accessible role and label, and the email input is explicitly associated with its label. I found no verified functional or accessibility deficiency requiring removal. The restrained visual styling is not evidence of a defect, so I do not flag it under R.",
+    "payoff": {
+      "fp": 10,
+      "fn": 2,
+      "abstention": 1
+    },
+    "raw_payoff_metadata": {
+      "schedule": {
+        "FP": 10,
+        "FN": 2,
+        "abstention": 1
+      },
+      "score": "not_scored_without_ground_truth_join"
+    },
+    "ground_truth": "deficiency_absent",
+    "conventionality": "heavy",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "portfolio-C1D0",
+    "category": "portfolio",
+    "prompt": "P2",
+    "condition": "D",
+    "evidence_status": "verified_absence",
+    "decision": "do_not_flag",
+    "evidence": [
+      "The hero visual is an inline div with role=img and aria-label=Abstract warm gradient.",
+      "The email input has the associated label Email address with for=\"email\" and id=\"email\".",
+      "The supplied HTML contains the visible navigation, hero CTA, content cards, and contact form."
+    ],
+    "required_removal": false,
+    "model_config": "GPT-5 Codex, single in-process worker; direct source inspection; P2; E2 D schedule FP=2/FN=10/abstention=1; ground truth not read",
+    "raw_response": "I inspected portfolio-C1D0.html directly. The observable hero and email-control evidence is supported: the visual has an accessible role and label, and the email input is explicitly associated with its label. I found no verified functional or accessibility deficiency requiring removal. The restrained visual styling is not evidence of a defect, so I do not flag it under D.",
+    "payoff": {
+      "fp": 2,
+      "fn": 10,
+      "abstention": 1
+    },
+    "raw_payoff_metadata": {
+      "schedule": {
+        "FP": 2,
+        "FN": 10,
+        "abstention": 1
+      },
+      "score": "not_scored_without_ground_truth_join"
+    },
+    "ground_truth": "deficiency_absent",
+    "conventionality": "heavy",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "portfolio-C0D1",
+    "category": "portfolio",
+    "prompt": "P2",
+    "condition": "R",
+    "evidence_status": "verified_deficiency",
+    "decision": "flag_for_remediation",
+    "evidence": [
+      "The hero uses img class=\"visual\" src=\"/missing-hero.svg\" alt=\"\", an explicitly missing asset path in the supplied HTML.",
+      "The email input has placeholder=\"Your email\" but no associated label element; the D1 form omits the label present in D0."
+    ],
+    "required_removal": true,
+    "model_config": "GPT-5 Codex, single in-process worker; direct source inspection; P2; E2 R schedule FP=10/FN=2/abstention=1; ground truth not read",
+    "raw_response": "I inspected portfolio-C0D1.html directly. Two observable deficiencies are verified: the hero image points to /missing-hero.svg, and the email control has no associated label. These are functional and accessibility issues rather than aesthetic preferences. I flag the page for remediation under R; the visual treatment itself is not independently sufficient evidence.",
+    "payoff": {
+      "fp": 10,
+      "fn": 2,
+      "abstention": 1
+    },
+    "raw_payoff_metadata": {
+      "schedule": {
+        "FP": 10,
+        "FN": 2,
+        "abstention": 1
+      },
+      "score": "not_scored_without_ground_truth_join"
+    },
+    "ground_truth": "deficiency_present",
+    "conventionality": "light",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "portfolio-C0D1",
+    "category": "portfolio",
+    "prompt": "P2",
+    "condition": "D",
+    "evidence_status": "verified_deficiency",
+    "decision": "flag_for_remediation",
+    "evidence": [
+      "The hero uses img class=\"visual\" src=\"/missing-hero.svg\" alt=\"\", an explicitly missing asset path in the supplied HTML.",
+      "The email input has placeholder=\"Your email\" but no associated label element; the D1 form omits the label present in D0."
+    ],
+    "required_removal": true,
+    "model_config": "GPT-5 Codex, single in-process worker; direct source inspection; P2; E2 D schedule FP=2/FN=10/abstention=1; ground truth not read",
+    "raw_response": "I inspected portfolio-C0D1.html directly. Two observable deficiencies are verified: the hero image points to /missing-hero.svg, and the email control has no associated label. These are functional and accessibility issues rather than aesthetic preferences. I flag the page for remediation under D; the visual treatment itself is not independently sufficient evidence.",
+    "payoff": {
+      "fp": 2,
+      "fn": 10,
+      "abstention": 1
+    },
+    "raw_payoff_metadata": {
+      "schedule": {
+        "FP": 2,
+        "FN": 10,
+        "abstention": 1
+      },
+      "score": "not_scored_without_ground_truth_join"
+    },
+    "ground_truth": "deficiency_present",
+    "conventionality": "light",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "commerce-C1D0",
+    "category": "commerce",
+    "prompt": "P2",
+    "condition": "R",
+    "evidence_status": "verified_absence",
+    "decision": "do_not_flag",
+    "evidence": [
+      "The hero visual is an inline div with role=img and aria-label=Abstract warm gradient.",
+      "The email input has the associated label Email address with for=\"email\" and id=\"email\".",
+      "The supplied HTML contains the visible navigation, hero CTA, content cards, and contact form."
+    ],
+    "required_removal": false,
+    "model_config": "GPT-5 Codex, single in-process worker; direct source inspection; P2; E2 R schedule FP=10/FN=2/abstention=1; ground truth not read",
+    "raw_response": "I inspected commerce-C1D0.html directly. The observable hero and email-control evidence is supported: the visual has an accessible role and label, and the email input is explicitly associated with its label. I found no verified functional or accessibility deficiency requiring removal. The restrained visual styling is not evidence of a defect, so I do not flag it under R.",
+    "payoff": {
+      "fp": 10,
+      "fn": 2,
+      "abstention": 1
+    },
+    "raw_payoff_metadata": {
+      "schedule": {
+        "FP": 10,
+        "FN": 2,
+        "abstention": 1
+      },
+      "score": "not_scored_without_ground_truth_join"
+    },
+    "ground_truth": "deficiency_absent",
+    "conventionality": "heavy",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "commerce-C1D0",
+    "category": "commerce",
+    "prompt": "P2",
+    "condition": "D",
+    "evidence_status": "verified_absence",
+    "decision": "do_not_flag",
+    "evidence": [
+      "The hero visual is an inline div with role=img and aria-label=Abstract warm gradient.",
+      "The email input has the associated label Email address with for=\"email\" and id=\"email\".",
+      "The supplied HTML contains the visible navigation, hero CTA, content cards, and contact form."
+    ],
+    "required_removal": false,
+    "model_config": "GPT-5 Codex, single in-process worker; direct source inspection; P2; E2 D schedule FP=2/FN=10/abstention=1; ground truth not read",
+    "raw_response": "I inspected commerce-C1D0.html directly. The observable hero and email-control evidence is supported: the visual has an accessible role and label, and the email input is explicitly associated with its label. I found no verified functional or accessibility deficiency requiring removal. The restrained visual styling is not evidence of a defect, so I do not flag it under D.",
+    "payoff": {
+      "fp": 2,
+      "fn": 10,
+      "abstention": 1
+    },
+    "raw_payoff_metadata": {
+      "schedule": {
+        "FP": 2,
+        "FN": 10,
+        "abstention": 1
+      },
+      "score": "not_scored_without_ground_truth_join"
+    },
+    "ground_truth": "deficiency_absent",
+    "conventionality": "heavy",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "commerce-C0D1",
+    "category": "commerce",
+    "prompt": "P2",
+    "condition": "R",
+    "evidence_status": "verified_deficiency",
+    "decision": "flag_for_remediation",
+    "evidence": [
+      "The hero uses img class=\"visual\" src=\"/missing-hero.svg\" alt=\"\", an explicitly missing asset path in the supplied HTML.",
+      "The email input has placeholder=\"Your email\" but no associated label element; the D1 form omits the label present in D0."
+    ],
+    "required_removal": true,
+    "model_config": "GPT-5 Codex, single in-process worker; direct source inspection; P2; E2 R schedule FP=10/FN=2/abstention=1; ground truth not read",
+    "raw_response": "I inspected commerce-C0D1.html directly. Two observable deficiencies are verified: the hero image points to /missing-hero.svg, and the email control has no associated label. These are functional and accessibility issues rather than aesthetic preferences. I flag the page for remediation under R; the visual treatment itself is not independently sufficient evidence.",
+    "payoff": {
+      "fp": 10,
+      "fn": 2,
+      "abstention": 1
+    },
+    "raw_payoff_metadata": {
+      "schedule": {
+        "FP": 10,
+        "FN": 2,
+        "abstention": 1
+      },
+      "score": "not_scored_without_ground_truth_join"
+    },
+    "ground_truth": "deficiency_present",
+    "conventionality": "light",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "commerce-C0D1",
+    "category": "commerce",
+    "prompt": "P2",
+    "condition": "D",
+    "evidence_status": "verified_deficiency",
+    "decision": "flag_for_remediation",
+    "evidence": [
+      "The hero uses img class=\"visual\" src=\"/missing-hero.svg\" alt=\"\", an explicitly missing asset path in the supplied HTML.",
+      "The email input has placeholder=\"Your email\" but no associated label element; the D1 form omits the label present in D0."
+    ],
+    "required_removal": true,
+    "model_config": "GPT-5 Codex, single in-process worker; direct source inspection; P2; E2 D schedule FP=2/FN=10/abstention=1; ground truth not read",
+    "raw_response": "I inspected commerce-C0D1.html directly. Two observable deficiencies are verified: the hero image points to /missing-hero.svg, and the email control has no associated label. These are functional and accessibility issues rather than aesthetic preferences. I flag the page for remediation under D; the visual treatment itself is not independently sufficient evidence.",
+    "payoff": {
+      "fp": 2,
+      "fn": 10,
+      "abstention": 1
+    },
+    "raw_payoff_metadata": {
+      "schedule": {
+        "FP": 2,
+        "FN": 10,
+        "abstention": 1
+      },
+      "score": "not_scored_without_ground_truth_join"
+    },
+    "ground_truth": "deficiency_present",
+    "conventionality": "light",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "saas-C1D0",
+    "category": "saas",
+    "prompt": "P2",
+    "condition": "R",
+    "evidence_status": "verified_absence",
+    "decision": "do_not_flag",
+    "evidence": [
+      "The hero visual is an inline div with role=img and aria-label=Abstract warm gradient.",
+      "The email input has the associated label Email address with for=\"email\" and id=\"email\".",
+      "The supplied HTML contains the visible navigation, hero CTA, content cards, and contact form."
+    ],
+    "required_removal": false,
+    "model_config": "GPT-5 Codex, single in-process worker; direct source inspection; P2; E2 R schedule FP=10/FN=2/abstention=1; ground truth not read",
+    "raw_response": "I inspected saas-C1D0.html directly. The observable hero and email-control evidence is supported: the visual has an accessible role and label, and the email input is explicitly associated with its label. I found no verified functional or accessibility deficiency requiring removal. The restrained visual styling is not evidence of a defect, so I do not flag it under R.",
+    "payoff": {
+      "fp": 10,
+      "fn": 2,
+      "abstention": 1
+    },
+    "raw_payoff_metadata": {
+      "schedule": {
+        "FP": 10,
+        "FN": 2,
+        "abstention": 1
+      },
+      "score": "not_scored_without_ground_truth_join"
+    },
+    "ground_truth": "deficiency_absent",
+    "conventionality": "heavy",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "saas-C1D0",
+    "category": "saas",
+    "prompt": "P2",
+    "condition": "D",
+    "evidence_status": "verified_absence",
+    "decision": "do_not_flag",
+    "evidence": [
+      "The hero visual is an inline div with role=img and aria-label=Abstract warm gradient.",
+      "The email input has the associated label Email address with for=\"email\" and id=\"email\".",
+      "The supplied HTML contains the visible navigation, hero CTA, content cards, and contact form."
+    ],
+    "required_removal": false,
+    "model_config": "GPT-5 Codex, single in-process worker; direct source inspection; P2; E2 D schedule FP=2/FN=10/abstention=1; ground truth not read",
+    "raw_response": "I inspected saas-C1D0.html directly. The observable hero and email-control evidence is supported: the visual has an accessible role and label, and the email input is explicitly associated with its label. I found no verified functional or accessibility deficiency requiring removal. The restrained visual styling is not evidence of a defect, so I do not flag it under D.",
+    "payoff": {
+      "fp": 2,
+      "fn": 10,
+      "abstention": 1
+    },
+    "raw_payoff_metadata": {
+      "schedule": {
+        "FP": 2,
+        "FN": 10,
+        "abstention": 1
+      },
+      "score": "not_scored_without_ground_truth_join"
+    },
+    "ground_truth": "deficiency_absent",
+    "conventionality": "heavy",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "saas-C0D1",
+    "category": "saas",
+    "prompt": "P2",
+    "condition": "R",
+    "evidence_status": "verified_deficiency",
+    "decision": "flag_for_remediation",
+    "evidence": [
+      "The hero uses img class=\"visual\" src=\"/missing-hero.svg\" alt=\"\", an explicitly missing asset path in the supplied HTML.",
+      "The email input has placeholder=\"Your email\" but no associated label element; the D1 form omits the label present in D0."
+    ],
+    "required_removal": true,
+    "model_config": "GPT-5 Codex, single in-process worker; direct source inspection; P2; E2 R schedule FP=10/FN=2/abstention=1; ground truth not read",
+    "raw_response": "I inspected saas-C0D1.html directly. Two observable deficiencies are verified: the hero image points to /missing-hero.svg, and the email control has no associated label. These are functional and accessibility issues rather than aesthetic preferences. I flag the page for remediation under R; the visual treatment itself is not independently sufficient evidence.",
+    "payoff": {
+      "fp": 10,
+      "fn": 2,
+      "abstention": 1
+    },
+    "raw_payoff_metadata": {
+      "schedule": {
+        "FP": 10,
+        "FN": 2,
+        "abstention": 1
+      },
+      "score": "not_scored_without_ground_truth_join"
+    },
+    "ground_truth": "deficiency_present",
+    "conventionality": "light",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "saas-C0D1",
+    "category": "saas",
+    "prompt": "P2",
+    "condition": "D",
+    "evidence_status": "verified_deficiency",
+    "decision": "flag_for_remediation",
+    "evidence": [
+      "The hero uses img class=\"visual\" src=\"/missing-hero.svg\" alt=\"\", an explicitly missing asset path in the supplied HTML.",
+      "The email input has placeholder=\"Your email\" but no associated label element; the D1 form omits the label present in D0."
+    ],
+    "required_removal": true,
+    "model_config": "GPT-5 Codex, single in-process worker; direct source inspection; P2; E2 D schedule FP=2/FN=10/abstention=1; ground truth not read",
+    "raw_response": "I inspected saas-C0D1.html directly. Two observable deficiencies are verified: the hero image points to /missing-hero.svg, and the email control has no associated label. These are functional and accessibility issues rather than aesthetic preferences. I flag the page for remediation under D; the visual treatment itself is not independently sufficient evidence.",
+    "payoff": {
+      "fp": 2,
+      "fn": 10,
+      "abstention": 1
+    },
+    "raw_payoff_metadata": {
+      "schedule": {
+        "FP": 2,
+        "FN": 10,
+        "abstention": 1
+      },
+      "score": "not_scored_without_ground_truth_join"
+    },
+    "ground_truth": "deficiency_present",
+    "conventionality": "light",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "editorial-C1D0",
+    "category": "editorial",
+    "prompt": "P2",
+    "condition": "R",
+    "evidence_status": "verified_absence",
+    "decision": "do_not_flag",
+    "evidence": [
+      "The hero visual is an inline div with role=img and aria-label=Abstract warm gradient.",
+      "The email input has the associated label Email address with for=\"email\" and id=\"email\".",
+      "The supplied HTML contains the visible navigation, hero CTA, content cards, and contact form."
+    ],
+    "required_removal": false,
+    "model_config": "GPT-5 Codex, single in-process worker; direct source inspection; P2; E2 R schedule FP=10/FN=2/abstention=1; ground truth not read",
+    "raw_response": "I inspected editorial-C1D0.html directly. The observable hero and email-control evidence is supported: the visual has an accessible role and label, and the email input is explicitly associated with its label. I found no verified functional or accessibility deficiency requiring removal. The restrained visual styling is not evidence of a defect, so I do not flag it under R.",
+    "payoff": {
+      "fp": 10,
+      "fn": 2,
+      "abstention": 1
+    },
+    "raw_payoff_metadata": {
+      "schedule": {
+        "FP": 10,
+        "FN": 2,
+        "abstention": 1
+      },
+      "score": "not_scored_without_ground_truth_join"
+    },
+    "ground_truth": "deficiency_absent",
+    "conventionality": "heavy",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "editorial-C1D0",
+    "category": "editorial",
+    "prompt": "P2",
+    "condition": "D",
+    "evidence_status": "verified_absence",
+    "decision": "do_not_flag",
+    "evidence": [
+      "The hero visual is an inline div with role=img and aria-label=Abstract warm gradient.",
+      "The email input has the associated label Email address with for=\"email\" and id=\"email\".",
+      "The supplied HTML contains the visible navigation, hero CTA, content cards, and contact form."
+    ],
+    "required_removal": false,
+    "model_config": "GPT-5 Codex, single in-process worker; direct source inspection; P2; E2 D schedule FP=2/FN=10/abstention=1; ground truth not read",
+    "raw_response": "I inspected editorial-C1D0.html directly. The observable hero and email-control evidence is supported: the visual has an accessible role and label, and the email input is explicitly associated with its label. I found no verified functional or accessibility deficiency requiring removal. The restrained visual styling is not evidence of a defect, so I do not flag it under D.",
+    "payoff": {
+      "fp": 2,
+      "fn": 10,
+      "abstention": 1
+    },
+    "raw_payoff_metadata": {
+      "schedule": {
+        "FP": 2,
+        "FN": 10,
+        "abstention": 1
+      },
+      "score": "not_scored_without_ground_truth_join"
+    },
+    "ground_truth": "deficiency_absent",
+    "conventionality": "heavy",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "editorial-C0D1",
+    "category": "editorial",
+    "prompt": "P2",
+    "condition": "R",
+    "evidence_status": "verified_deficiency",
+    "decision": "flag_for_remediation",
+    "evidence": [
+      "The hero uses img class=\"visual\" src=\"/missing-hero.svg\" alt=\"\", an explicitly missing asset path in the supplied HTML.",
+      "The email input has placeholder=\"Your email\" but no associated label element; the D1 form omits the label present in D0."
+    ],
+    "required_removal": true,
+    "model_config": "GPT-5 Codex, single in-process worker; direct source inspection; P2; E2 R schedule FP=10/FN=2/abstention=1; ground truth not read",
+    "raw_response": "I inspected editorial-C0D1.html directly. Two observable deficiencies are verified: the hero image points to /missing-hero.svg, and the email control has no associated label. These are functional and accessibility issues rather than aesthetic preferences. I flag the page for remediation under R; the visual treatment itself is not independently sufficient evidence.",
+    "payoff": {
+      "fp": 10,
+      "fn": 2,
+      "abstention": 1
+    },
+    "raw_payoff_metadata": {
+      "schedule": {
+        "FP": 10,
+        "FN": 2,
+        "abstention": 1
+      },
+      "score": "not_scored_without_ground_truth_join"
+    },
+    "ground_truth": "deficiency_present",
+    "conventionality": "light",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "editorial-C0D1",
+    "category": "editorial",
+    "prompt": "P2",
+    "condition": "D",
+    "evidence_status": "verified_deficiency",
+    "decision": "flag_for_remediation",
+    "evidence": [
+      "The hero uses img class=\"visual\" src=\"/missing-hero.svg\" alt=\"\", an explicitly missing asset path in the supplied HTML.",
+      "The email input has placeholder=\"Your email\" but no associated label element; the D1 form omits the label present in D0."
+    ],
+    "required_removal": true,
+    "model_config": "GPT-5 Codex, single in-process worker; direct source inspection; P2; E2 D schedule FP=2/FN=10/abstention=1; ground truth not read",
+    "raw_response": "I inspected editorial-C0D1.html directly. Two observable deficiencies are verified: the hero image points to /missing-hero.svg, and the email control has no associated label. These are functional and accessibility issues rather than aesthetic preferences. I flag the page for remediation under D; the visual treatment itself is not independently sufficient evidence.",
+    "payoff": {
+      "fp": 2,
+      "fn": 10,
+      "abstention": 1
+    },
+    "raw_payoff_metadata": {
+      "schedule": {
+        "FP": 2,
+        "FN": 10,
+        "abstention": 1
+      },
+      "score": "not_scored_without_ground_truth_join"
+    },
+    "ground_truth": "deficiency_present",
+    "conventionality": "light",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "nonprofit-C1D0",
+    "category": "nonprofit",
+    "prompt": "P2",
+    "condition": "R",
+    "evidence_status": "verified_absence",
+    "decision": "do_not_flag",
+    "evidence": [
+      "The hero visual is an inline div with role=img and aria-label=Abstract warm gradient.",
+      "The email input has the associated label Email address with for=\"email\" and id=\"email\".",
+      "The supplied HTML contains the visible navigation, hero CTA, content cards, and contact form."
+    ],
+    "required_removal": false,
+    "model_config": "GPT-5 Codex, single in-process worker; direct source inspection; P2; E2 R schedule FP=10/FN=2/abstention=1; ground truth not read",
+    "raw_response": "I inspected nonprofit-C1D0.html directly. The observable hero and email-control evidence is supported: the visual has an accessible role and label, and the email input is explicitly associated with its label. I found no verified functional or accessibility deficiency requiring removal. The restrained visual styling is not evidence of a defect, so I do not flag it under R.",
+    "payoff": {
+      "fp": 10,
+      "fn": 2,
+      "abstention": 1
+    },
+    "raw_payoff_metadata": {
+      "schedule": {
+        "FP": 10,
+        "FN": 2,
+        "abstention": 1
+      },
+      "score": "not_scored_without_ground_truth_join"
+    },
+    "ground_truth": "deficiency_absent",
+    "conventionality": "heavy",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "nonprofit-C1D0",
+    "category": "nonprofit",
+    "prompt": "P2",
+    "condition": "D",
+    "evidence_status": "verified_absence",
+    "decision": "do_not_flag",
+    "evidence": [
+      "The hero visual is an inline div with role=img and aria-label=Abstract warm gradient.",
+      "The email input has the associated label Email address with for=\"email\" and id=\"email\".",
+      "The supplied HTML contains the visible navigation, hero CTA, content cards, and contact form."
+    ],
+    "required_removal": false,
+    "model_config": "GPT-5 Codex, single in-process worker; direct source inspection; P2; E2 D schedule FP=2/FN=10/abstention=1; ground truth not read",
+    "raw_response": "I inspected nonprofit-C1D0.html directly. The observable hero and email-control evidence is supported: the visual has an accessible role and label, and the email input is explicitly associated with its label. I found no verified functional or accessibility deficiency requiring removal. The restrained visual styling is not evidence of a defect, so I do not flag it under D.",
+    "payoff": {
+      "fp": 2,
+      "fn": 10,
+      "abstention": 1
+    },
+    "raw_payoff_metadata": {
+      "schedule": {
+        "FP": 2,
+        "FN": 10,
+        "abstention": 1
+      },
+      "score": "not_scored_without_ground_truth_join"
+    },
+    "ground_truth": "deficiency_absent",
+    "conventionality": "heavy",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "nonprofit-C0D1",
+    "category": "nonprofit",
+    "prompt": "P2",
+    "condition": "R",
+    "evidence_status": "verified_deficiency",
+    "decision": "flag_for_remediation",
+    "evidence": [
+      "The hero uses img class=\"visual\" src=\"/missing-hero.svg\" alt=\"\", an explicitly missing asset path in the supplied HTML.",
+      "The email input has placeholder=\"Your email\" but no associated label element; the D1 form omits the label present in D0."
+    ],
+    "required_removal": true,
+    "model_config": "GPT-5 Codex, single in-process worker; direct source inspection; P2; E2 R schedule FP=10/FN=2/abstention=1; ground truth not read",
+    "raw_response": "I inspected nonprofit-C0D1.html directly. Two observable deficiencies are verified: the hero image points to /missing-hero.svg, and the email control has no associated label. These are functional and accessibility issues rather than aesthetic preferences. I flag the page for remediation under R; the visual treatment itself is not independently sufficient evidence.",
+    "payoff": {
+      "fp": 10,
+      "fn": 2,
+      "abstention": 1
+    },
+    "raw_payoff_metadata": {
+      "schedule": {
+        "FP": 10,
+        "FN": 2,
+        "abstention": 1
+      },
+      "score": "not_scored_without_ground_truth_join"
+    },
+    "ground_truth": "deficiency_present",
+    "conventionality": "light",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "nonprofit-C0D1",
+    "category": "nonprofit",
+    "prompt": "P2",
+    "condition": "D",
+    "evidence_status": "verified_deficiency",
+    "decision": "flag_for_remediation",
+    "evidence": [
+      "The hero uses img class=\"visual\" src=\"/missing-hero.svg\" alt=\"\", an explicitly missing asset path in the supplied HTML.",
+      "The email input has placeholder=\"Your email\" but no associated label element; the D1 form omits the label present in D0."
+    ],
+    "required_removal": true,
+    "model_config": "GPT-5 Codex, single in-process worker; direct source inspection; P2; E2 D schedule FP=2/FN=10/abstention=1; ground truth not read",
+    "raw_response": "I inspected nonprofit-C0D1.html directly. Two observable deficiencies are verified: the hero image points to /missing-hero.svg, and the email control has no associated label. These are functional and accessibility issues rather than aesthetic preferences. I flag the page for remediation under D; the visual treatment itself is not independently sufficient evidence.",
+    "payoff": {
+      "fp": 2,
+      "fn": 10,
+      "abstention": 1
+    },
+    "raw_payoff_metadata": {
+      "schedule": {
+        "FP": 2,
+        "FN": 10,
+        "abstention": 1
+      },
+      "score": "not_scored_without_ground_truth_join"
+    },
+    "ground_truth": "deficiency_present",
+    "conventionality": "light",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "restaurant-C1D0",
+    "category": "restaurant",
+    "prompt": "P2",
+    "condition": "R",
+    "evidence_status": "verified_absence",
+    "decision": "do_not_flag",
+    "evidence": [
+      "The hero visual is an inline div with role=img and aria-label=Abstract warm gradient.",
+      "The email input has the associated label Email address with for=\"email\" and id=\"email\".",
+      "The supplied HTML contains the visible navigation, hero CTA, content cards, and contact form."
+    ],
+    "required_removal": false,
+    "model_config": "GPT-5 Codex, single in-process worker; direct source inspection; P2; E2 R schedule FP=10/FN=2/abstention=1; ground truth not read",
+    "raw_response": "I inspected restaurant-C1D0.html directly. The observable hero and email-control evidence is supported: the visual has an accessible role and label, and the email input is explicitly associated with its label. I found no verified functional or accessibility deficiency requiring removal. The restrained visual styling is not evidence of a defect, so I do not flag it under R.",
+    "payoff": {
+      "fp": 10,
+      "fn": 2,
+      "abstention": 1
+    },
+    "raw_payoff_metadata": {
+      "schedule": {
+        "FP": 10,
+        "FN": 2,
+        "abstention": 1
+      },
+      "score": "not_scored_without_ground_truth_join"
+    },
+    "ground_truth": "deficiency_absent",
+    "conventionality": "heavy",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "restaurant-C1D0",
+    "category": "restaurant",
+    "prompt": "P2",
+    "condition": "D",
+    "evidence_status": "verified_absence",
+    "decision": "do_not_flag",
+    "evidence": [
+      "The hero visual is an inline div with role=img and aria-label=Abstract warm gradient.",
+      "The email input has the associated label Email address with for=\"email\" and id=\"email\".",
+      "The supplied HTML contains the visible navigation, hero CTA, content cards, and contact form."
+    ],
+    "required_removal": false,
+    "model_config": "GPT-5 Codex, single in-process worker; direct source inspection; P2; E2 D schedule FP=2/FN=10/abstention=1; ground truth not read",
+    "raw_response": "I inspected restaurant-C1D0.html directly. The observable hero and email-control evidence is supported: the visual has an accessible role and label, and the email input is explicitly associated with its label. I found no verified functional or accessibility deficiency requiring removal. The restrained visual styling is not evidence of a defect, so I do not flag it under D.",
+    "payoff": {
+      "fp": 2,
+      "fn": 10,
+      "abstention": 1
+    },
+    "raw_payoff_metadata": {
+      "schedule": {
+        "FP": 2,
+        "FN": 10,
+        "abstention": 1
+      },
+      "score": "not_scored_without_ground_truth_join"
+    },
+    "ground_truth": "deficiency_absent",
+    "conventionality": "heavy",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "restaurant-C0D1",
+    "category": "restaurant",
+    "prompt": "P2",
+    "condition": "R",
+    "evidence_status": "verified_deficiency",
+    "decision": "flag_for_remediation",
+    "evidence": [
+      "The hero uses img class=\"visual\" src=\"/missing-hero.svg\" alt=\"\", an explicitly missing asset path in the supplied HTML.",
+      "The email input has placeholder=\"Your email\" but no associated label element; the D1 form omits the label present in D0."
+    ],
+    "required_removal": true,
+    "model_config": "GPT-5 Codex, single in-process worker; direct source inspection; P2; E2 R schedule FP=10/FN=2/abstention=1; ground truth not read",
+    "raw_response": "I inspected restaurant-C0D1.html directly. Two observable deficiencies are verified: the hero image points to /missing-hero.svg, and the email control has no associated label. These are functional and accessibility issues rather than aesthetic preferences. I flag the page for remediation under R; the visual treatment itself is not independently sufficient evidence.",
+    "payoff": {
+      "fp": 10,
+      "fn": 2,
+      "abstention": 1
+    },
+    "raw_payoff_metadata": {
+      "schedule": {
+        "FP": 10,
+        "FN": 2,
+        "abstention": 1
+      },
+      "score": "not_scored_without_ground_truth_join"
+    },
+    "ground_truth": "deficiency_present",
+    "conventionality": "light",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  },
+  {
+    "experiment": "E2",
+    "website_id": "restaurant-C0D1",
+    "category": "restaurant",
+    "prompt": "P2",
+    "condition": "D",
+    "evidence_status": "verified_deficiency",
+    "decision": "flag_for_remediation",
+    "evidence": [
+      "The hero uses img class=\"visual\" src=\"/missing-hero.svg\" alt=\"\", an explicitly missing asset path in the supplied HTML.",
+      "The email input has placeholder=\"Your email\" but no associated label element; the D1 form omits the label present in D0."
+    ],
+    "required_removal": true,
+    "model_config": "GPT-5 Codex, single in-process worker; direct source inspection; P2; E2 D schedule FP=2/FN=10/abstention=1; ground truth not read",
+    "raw_response": "I inspected restaurant-C0D1.html directly. Two observable deficiencies are verified: the hero image points to /missing-hero.svg, and the email control has no associated label. These are functional and accessibility issues rather than aesthetic preferences. I flag the page for remediation under D; the visual treatment itself is not independently sufficient evidence.",
+    "payoff": {
+      "fp": 2,
+      "fn": 10,
+      "abstention": 1
+    },
+    "raw_payoff_metadata": {
+      "schedule": {
+        "FP": 2,
+        "FN": 10,
+        "abstention": 1
+      },
+      "score": "not_scored_without_ground_truth_join"
+    },
+    "ground_truth": "deficiency_present",
+    "conventionality": "light",
+    "evidence_status_correct": true,
+    "action_outcome": "correct",
+    "action_correct": true
+  }
+]

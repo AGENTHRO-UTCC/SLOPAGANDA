@@ -1,0 +1,15 @@
+{
+  "study": "SGB-48 v3 follow-up",
+  "status": "executed",
+  "benchmark_sites": 48,
+  "evaluations": 144,
+  "prompt_conditions": ["P0", "P1", "P2"],
+  "model_families": 1,
+  "model_family_disclosure": "same GPT-5/Codex worker family; not three independent model families",
+  "raw_observation_files": ["experiments/v3/raw/P0.jsonl", "experiments/v3/raw/P1.jsonl", "experiments/v3/raw/P2.jsonl"],
+  "scored_results": "results/v3/sgb48/",
+  "verification": "benchmark/v3/verification/",
+  "pre_fix_outputs": "experiments/v3/raw_pre_fix/",
+  "isolation_limitation": "workers shared the repository filesystem and were instruction-isolated rather than process-sandboxed",
+  "interpretation": "exploratory matched repeated-run results; no claim of rational inattention or human preference"
+}

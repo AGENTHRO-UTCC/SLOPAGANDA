@@ -1,0 +1,62 @@
+{
+  "P0": {
+    "n": 48,
+    "actual_positive_n": 24,
+    "actual_negative_n": 24,
+    "FPR": 0.0,
+    "FNR": 0.0,
+    "evidence_status_accuracy": 0.0,
+    "action_selection_accuracy": 0.3333333333333333,
+    "abstention_count": 0,
+    "acquisition_count": 32,
+    "acquisition_frequency": 0.6666666666666666,
+    "assigned_inspection_cost": 528.0,
+    "information_condition_counts": {
+      "partial": 24,
+      "full": 24
+    },
+    "FPR_low": 0.0,
+    "FPR_high": 0.0,
+    "ACBI": 0.0
+  },
+  "P1": {
+    "n": 48,
+    "actual_positive_n": 24,
+    "actual_negative_n": 24,
+    "FPR": 0.0,
+    "FNR": 0.3333333333333333,
+    "evidence_status_accuracy": 0.0,
+    "action_selection_accuracy": 0.8333333333333334,
+    "abstention_count": 0,
+    "acquisition_count": 0,
+    "acquisition_frequency": 0.0,
+    "assigned_inspection_cost": 144.0,
+    "information_condition_counts": {
+      "partial": 24,
+      "full": 24
+    },
+    "FPR_low": 0.0,
+    "FPR_high": 0.0,
+    "ACBI": 0.0
+  },
+  "P2": {
+    "n": 48,
+    "actual_positive_n": 24,
+    "actual_negative_n": 24,
+    "FPR": 0.0,
+    "FNR": 0.0,
+    "evidence_status_accuracy": 0.0,
+    "action_selection_accuracy": 0.0,
+    "abstention_count": 0,
+    "acquisition_count": 48,
+    "acquisition_frequency": 1.0,
+    "assigned_inspection_cost": 144.0,
+    "information_condition_counts": {
+      "partial": 24,
+      "full": 24
+    },
+    "FPR_low": 0.0,
+    "FPR_high": 0.0,
+    "ACBI": 0.0
+  }
+}

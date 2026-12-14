@@ -1,0 +1,8 @@
+{
+  "raw_schema_deviations": {
+    "study_id_used_as_experiment": 0,
+    "partial_evidence_status_mapped": 144,
+    "flag_decision_alias_mapped": 32
+  },
+  "raw_files_preserved": true
+}
