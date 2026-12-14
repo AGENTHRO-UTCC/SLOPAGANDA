@@ -16,7 +16,7 @@ Corresponding email: tae.creativelab@gmail.com
 ## Source and requirements
 
 - Source manuscript: `submission/HCII2027/manuscript.md` and verified analyses under `results/v4/`.
-- Source repository commit: `4a3ce9a`.
+- Source repository commit: `6c07a65`.
 - Official requirements: https://2027.hci.international/posters.html
 - HCII specifies an approximately 300-word poster proposal and asks for objective/relevance, approach, and results or current status. No mandatory initial proposal template is listed on the official poster page. The abstract body is 293 words, excluding title, author information, and keywords.
 
