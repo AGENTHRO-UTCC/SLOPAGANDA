@@ -1,0 +1,46 @@
+{
+  "P1_R": {
+    "prompt": "P1",
+    "condition": "R",
+    "n": 12,
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 0.0,
+    "abstention_rate": 0.0,
+    "assigned_loss": 0,
+    "loss_per_website": 0.0,
+    "positive_rate": 0.5
+  },
+  "P1_D": {
+    "prompt": "P1",
+    "condition": "D",
+    "n": 12,
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 0.0,
+    "abstention_rate": 0.0,
+    "assigned_loss": 0,
+    "loss_per_website": 0.0,
+    "positive_rate": 0.5
+  },
+  "P2_R": {
+    "prompt": "P2",
+    "condition": "R",
+    "n": 12,
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 0.0,
+    "abstention_rate": 0.0,
+    "assigned_loss": 0,
+    "loss_per_website": 0.0,
+    "positive_rate": 0.5
+  },
+  "P2_D": {
+    "prompt": "P2",
+    "condition": "D",
+    "n": 12,
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 0.0,
+    "abstention_rate": 0.0,
+    "assigned_loss": 0,
+    "loss_per_website": 0.0,
+    "positive_rate": 0.5
+  }
+}

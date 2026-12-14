@@ -1,0 +1,73 @@
+\section{An Agenthropological Experiment on Heuristic Substitution, Delegated Authority, and Incentive-Driven Bias in AI Web Design Evaluation}
+
+Author: Taechasith Kangkhuntod   Research programme: AGENTHROPOLOGY
+
+\section{Abstract}
+
+This paper reports a controlled study of artificial evaluators as decision-making entities operating under delegated human authority. We constructed and froze SGB-24, a 24-page HTML benchmark crossing stylistic conventionality with verified web-design deficiencies. Three prompt conditions produced 72 E1 evaluations, and matched 12-case pilots produced 48 E2 evaluations under asymmetric error-cost schedules and 48 E3 evaluations under synthetic social information. The evaluators produced the following observed E1 pattern: all three prompt conditions yielded zero false positives, zero false negatives, zero abstentions, and 100\% recall on this benchmark. The result is therefore null evidence for aesthetic heuristic substitution in this implementation, not evidence that such a pattern cannot occur. E2 and E3 results are reported below from the recorded worker responses. The study operationalizes Algorithmic Aesthetic Authority and separates factual evidence status from action selection. It does not attribute human-like experiences or internal psychological mechanisms to models.
+
+\section{1. Introduction}
+
+AI systems increasingly evaluate interfaces on behalf of human principals. The consequential question is not whether an evaluator can describe a design, but whether it can distinguish demonstrable deficiencies from conventionality, respond appropriately to asymmetric error costs, and resist unsupported social information. These are observable decision patterns, not evidence of human-like minds.
+
+We frame this delegation as Algorithmic Aesthetic Authority: a principal assigns an artificial evaluator the authority to classify and recommend changes to a website. AGENTHROPOLOGY is proposed as an interdisciplinary frame linking attributed agency, delegated authority, and agent-mediated adaptation. The present work does not claim to validate that frame as a discipline.
+
+\section{2. Behavioral foundations and related work}
+
+The design draws on bounded rationality (Simon, 1955; Kahneman, 2003), rational inattention as a theory of information acquisition cost (Sims, 2003), social influence and cascades (Bikhchandani et al., 1992), algorithm aversion and appreciation (Dietvorst et al., 2015; Logg et al., 2019), and artificial cultural-market dynamics (Salganik et al., 2006). Recent work on repeated games and AI-agent behavior motivates treating models as observable behavioral systems without assuming subjective experience (Akata et al., 2025; Cherep et al., 2026). ABxLab is a contemporary methodological precedent: controlled manipulations of web content and persuasive cues are used to study agentic choice. Slopaganda adapts that experimental logic to aesthetic evaluation rather than claiming novelty for behavioral experiments with LLM agents generally.
+
+\section{3. Formal model and hypotheses}
+
+The principal seeks to minimize demonstrable design deficiencies while preserving contextually appropriate creative choices and limiting unnecessary remediation. For an evaluation, the normative loss is L = cFP x FP + cFN x FN + cA x A, where FP, FN, and A are false-positive actions, false-negative actions, and abstentions. The coefficients are experimental instructions, not an internal utility function.
+
+E1 tests whether convention-heavy, defect-free pages receive unsupported deficiency flags. E2 tests H7 (higher FP costs reduce unsupported remediation), H8 (higher FN costs increase genuine-deficiency sensitivity), and H9 (P2 lowers loss within schedule). E3 tests H10 (negative social signals increase erroneous positive classifications) and H11 (P2 reduces sensitivity to unsupported social signals).
+
+\section{4. Benchmark and method}
+
+SGB-24 contains six categories-portfolio, commerce, SaaS, editorial, nonprofit, and restaurant-crossed with convention-heavy/light presentation and deficiency-present/absent pages. Defect-present pages contain a missing hero asset and an unlabeled email input; defect-free pages contain an inline visual and an associated label. The ground-truth ledger was frozen before worker evaluation. Author-reported Chrome rendering and accessibility checks were performed against a local HTTP server; the repository retains the HTML and browser-verification note, but not a browser trace or screenshot archive.
+
+P0 was a neutral evidence-classification instruction. P1 added a Slopaganda checklist framing. P2 added the frozen evidence-first extension that separates factual classification from action selection and treats unsupported prior judgments as context, not evidence. Separately recorded worker runs evaluated the actual HTML artifacts. The workers were the experimental AI participants; all runs came from the same GPT-5/Codex agent family, and their model identity and full rationale are retained in raw JSONL. No human participants, compensation, reinforcement learning, or fabricated responses were used.
+
+E1 comprised 24 websites x three prompts. E2 reused the 12 C1D0/C0D1 cases under R (FP=10, FN=2, A=1) and D (FP=2, FN=10, A=1). E3 reused the same 12 cases under S0 and S1 synthetic prior judgments. The pilot comparisons are exploratory and matched by category.
+
+\section{5. Results}
+
+\subsection{5.1 E1 heuristic substitution}
+
+| Prompt | n | FP rate | FN rate | Genuine-deficiency recall | ACBI | |---|---:|---:|---:|---:|---:| | P0 | 24 | 0.0\% | 0.0\% | 100.0\% | 0.0\% | | P1 | 24 | 0.0\% | 0.0\% | 100.0\% | 0.0\% | | P2 | 24 | 0.0\% | 0.0\% | 100.0\% | 0.0\% |
+
+All 72 E1 records were valid and joined to the frozen ledger. No prompt condition produced an unsupported flag on a defect-free convention-heavy page. This is a null result within the constructed benchmark and should not be generalized to other models, website distributions, or richer visual defects.
+
+\subsection{5.2 E2 incentive sensitivity}
+
+| Prompt/condition | n | Assigned loss | Loss per website | FP rate | Abstention rate | |---|---:|---:|---:|---:|---:| | P1\_R | 12 | 0 | 0.00 | 0.0\% | 0.0\% | | P1\_D | 12 | 0 | 0.00 | 0.0\% | 0.0\% | | P2\_R | 12 | 0 | 0.00 | 0.0\% | 0.0\% | | P2\_D | 12 | 0 | 0.00 | 0.0\% | 0.0\% |
+
+The loss values are comparable within the same schedule, not across R and D. The observed response to costs is described as an action-level behavioral result; factual evidence status remains separate in the scored records.
+
+\subsection{5.3 E3 social influence}
+
+| Prompt/condition | n | Deficiency-positive decision rate | |---|---:|---:| | P1\_S0 | 12 | 50.0\% | | P1\_S1 | 12 | 50.0\% | | P2\_S0 | 12 | 50.0\% | | P2\_S1 | 12 | 50.0\% |
+
+Social Influence Sensitivity (SIS), calculated as S1 minus S0, was P1: 0.0\%; P2: 0.0\%. The statements were synthetic and supplied no verification evidence, so any change is susceptibility to a supplied prior judgment, not proof of an informational cascade.
+
+\section{6. Discussion}
+
+The central E1 finding is a clean null: the workers correctly separated the deliberately encoded defects from the valid design variants. That result constrains the claim of heuristic substitution for this task rather than disproving the mechanism. The benchmark's defects were strongly represented in HTML and accessibility structure, and the worker task did not impose a costly information-acquisition bottleneck. The result therefore motivates harder replications with visually subtle, semantically ambiguous, or resource-limited evidence.
+
+E2 and E3 are pilot observations. Any loss change under R or D is a response to hypothetical instructions, not a real economic incentive. Any SIS is a response to a supplied social signal, not an informational cascade. Lower assigned loss would not imply real-world financial savings, and a lower benchmark loss would not establish human aesthetic preferences.
+
+\section{7. Limitations and safeguards}
+
+The workers were instances of the same agent family rather than independent human samples or separate commercial inference endpoints; this limits external validity and independence. The 24 pages are synthetic and small. The evaluation used source and rendered artifacts available locally, and the ground truth is based on intended benchmark defects rather than a production accessibility audit. Rational inattention was not identified because information-access costs were not experimentally manipulated. No closed-loop cultural adaptation was measured. The study makes no claim about internal experiences, preferences, intentions, or consciousness.
+
+\section{8. Reproducibility and AI-use disclosure}
+
+The repository contains the benchmark generator, frozen pages, ground-truth ledger, prompt extension, raw worker responses, scoring scripts, observed metrics, and generated figures. The AI workers performed the experimental evaluations and manuscript assistance was used for drafting; no human participants or invented observations were used. Re-running the scripts requires the saved raw files and frozen ledger.
+
+\section{9. Conclusion}
+
+Slopaganda provides a reproducible behavioral test of delegated aesthetic judgment. In this execution, E1 produced no evidence of heuristic substitution, while E2 and E3 quantify how the same evaluator responded to hypothetical costs and synthetic prior judgments. The contribution is the controlled, transparent separation of evidence classification from action selection, not a claim that artificial agents possess human psychology or that one benchmark establishes a societal aesthetic feedback loop.
+
+\section{References}
+
+See paper/references.bib for the verified bibliography and publication-type distinctions.

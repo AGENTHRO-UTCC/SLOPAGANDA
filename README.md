@@ -9,7 +9,7 @@ Public repository: https://github.com/taechasith/Slopaganda
 
 ## Status
 
-This checkout contains the v2.0 protocol and analysis scaffold. No benchmark, model, or worker artifacts were present when the extension was prepared; therefore E1, E2, and E3 are **protocol-only and unexecuted**. No empirical result, observation, figure, or model invocation is claimed.
+This checkout now contains the executed v2.0 study. SGB-24 comprises 24 generated HTML pages, with 72 E1 evaluations, 48 E2 pilot evaluations, and 48 E3 pilot evaluations. Raw model responses, scored observations, metrics, figures, manuscript sources, PDF, and an independent review are included. The workers were separately recorded runs from the same GPT-5/Codex agent family; this is an AI-run behavioral study, not an independent multi-model or human-participant sample.
 
 The execution budget is 600 seconds. The target design is E1 (72 evaluations), E2 (48), and E3 (48), for 168 website evaluations. If resources are insufficient, run E1 first and report later experiments as incomplete or unexecuted.
 
@@ -24,9 +24,10 @@ The execution budget is 600 seconds. The target design is E1 (72 evaluations), E
 - `experiments/shared/P2_PROMPT_EXTENSION.md` — frozen v2 P2 addition.
 - `analysis/economic_loss.py` — E2 metrics from observed JSONL/JSON data.
 - `analysis/social_influence.py` — E3 metrics from observed JSONL/JSON data.
-- `results/behavioral_metrics.json` — execution manifest; currently protocol-only.
-- `paper/` — manuscript outline and figure specifications; no empirical figures are populated.
+- `results/behavioral_metrics.json` — execution manifest for the observed study.
+- `paper/` — complete manuscript sources, PDF, references, and empirical figures.
+- `review/INDEPENDENT_REVIEW.md` — independent evidence and manuscript audit.
 
 ## Reproducibility rule
 
-Run analysis only on actual observations with verified ground truth. The scripts fail clearly on missing or malformed input and never synthesize responses. Keep evidence-status classification separate from action selection (`decision`).
+Run analysis only on actual observations with verified ground truth. The scripts fail clearly on missing or malformed input and never synthesize responses. Keep evidence-status classification separate from action selection (`decision`). E2/P2's original raw metadata is preserved in `experiments/raw_archive/` alongside the canonicalized raw schema.

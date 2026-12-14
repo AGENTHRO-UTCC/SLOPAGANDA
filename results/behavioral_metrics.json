@@ -1,15 +1,15 @@
 {
-  "status": "protocol_only",
+  "status": "executed",
   "as_of": "2026-12-14",
-  "observations_present": false,
+  "observations_present": true,
   "experiments": {
-    "E1": {"status": "unexecuted", "target_evaluations": 72},
-    "E2": {"status": "unexecuted", "target_evaluations": 48},
-    "E3": {"status": "unexecuted", "target_evaluations": 48}
+    "E1": {"status": "executed", "target_evaluations": 72, "raw_files": ["experiments/raw/P0.jsonl", "experiments/raw/P1.jsonl", "experiments/raw/P2.jsonl"]},
+    "E2": {"status": "executed", "target_evaluations": 48, "raw_files": ["experiments/raw/E2_P1.jsonl", "experiments/raw/E2_P2.jsonl"]},
+    "E3": {"status": "executed", "target_evaluations": 48, "raw_files": ["experiments/raw/E3_P1.jsonl", "experiments/raw/E3_P2.jsonl"]}
   },
   "total_target_evaluations": 168,
-  "model_invocations": null,
-  "metrics": null,
-  "figures": [],
-  "note": "No empirical result or figure may be populated until actual observations, frozen prompts, and verified ground truth are available."
+  "model_invocations": 168,
+  "metrics": {"E1": "results/e1_metrics.json", "E2": "results/e2_metrics.json", "E3": "results/e3_metrics.json"},
+  "figures": ["paper/figures/e1_false_positive_counts.svg", "paper/figures/e2_decision_loss_comparison.svg", "paper/figures/e3_social_influence_comparison.svg"],
+  "note": "All observations are worker-generated model responses. Scored metrics are joined to the frozen ground-truth ledger; no missing responses were simulated."
 }
