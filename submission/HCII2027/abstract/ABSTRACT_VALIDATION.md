@@ -8,7 +8,7 @@ Status: validated for author review; not submitted externally.
 2. Nantita Damrongpanawan — second author
 3. Manisara Barameechai — third author
 
-Shared affiliation: The Agenthropology Initiative, Faculty of Engineering,
+Shared affiliation: UTCC Agenthropology Initiative, Faculty of Engineering,
 University of the Thai Chamber of Commerce, Bangkok, Thailand.
 
 Corresponding email: tae.creativelab@gmail.com

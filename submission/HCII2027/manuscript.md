@@ -3,7 +3,7 @@
 **Taechasith Kangkhuntod**  
 **Nantita Damrongpanawan**  
 **Manisara Barameechai**  
-**The Agenthropology Initiative, Faculty of Engineering, University of the Thai Chamber of Commerce, Bangkok, Thailand**  
+**UTCC Agenthropology Initiative, Faculty of Engineering, University of the Thai Chamber of Commerce, Bangkok, Thailand**  
 Corresponding author: tae.creativelab@gmail.com
 
 ### Abstract
