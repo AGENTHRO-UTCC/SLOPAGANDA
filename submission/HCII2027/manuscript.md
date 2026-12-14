@@ -1,6 +1,7 @@
 # Slopaganda: An Agenthropological Study of Delegated Aesthetic Authority and Behavioral Economics in AI-Mediated Web Design
 
 **Taechasith Kangkhuntod**  
+**School of Engineering, UTCC**  
 **AGENTHROPOLOGY**
 
 ### Abstract

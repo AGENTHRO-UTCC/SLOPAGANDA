@@ -17,12 +17,12 @@ review. Official source: <https://2027.hci.international/posters.html>.
 ## Human gates before proposal or camera-ready submission
 
 - [ ] Confirm the author name exactly as it should appear in HCII and Springer systems.
-- [ ] Supply and confirm any institutional affiliation, email, and ORCID; leave absent fields blank if not applicable.
+- [ ] Confirm the supplied institutional affiliation: School of Engineering, UTCC; leave ORCID blank unless confirmed.
 - [ ] Confirm that AGENTHROPOLOGY is presented as a research programme/framework, not as an institution or established discipline.
 - [ ] Confirm originality, prior-publication status, and absence of conflicting submissions under HCII/Springer policy.
 - [ ] Check every cited source and URL against the final manuscript claims and bibliography.
 - [ ] Confirm that the submitted PDF is generated from the submitted editable source after the final metadata update.
-- [ ] Replace or validate the current non-Springer source wrapper against the official CCIS/Springer template when the conference supplies its camera-ready instructions.
+- [ ] Recheck the Springer source against any later HCII camera-ready instructions.
 - [ ] Re-render and inspect every final PDF page for figures, tables, equations, references, typography, and page count.
 - [ ] Confirm that all reported empirical results, model configuration details, and isolation limitations are supported by retained artifacts.
 - [ ] Review the AI-use disclosure and confirm that no AI-generated internal review is represented as formal peer review.

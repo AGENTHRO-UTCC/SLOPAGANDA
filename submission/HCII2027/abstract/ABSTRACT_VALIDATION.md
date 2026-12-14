@@ -33,6 +33,6 @@ Status: validated for author review; not submitted externally.
 
 ## Remaining author checks
 
-- Confirm the corresponding email and initiative wording before submission.
+- Confirm the corresponding email and School of Engineering, UTCC affiliation before submission.
 - Confirm the portal accepts the supplied abstract text and author metadata.
 - Submit manually; no conference submission was performed by this workflow.
